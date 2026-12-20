@@ -1,0 +1,41 @@
+Contracts: 72
+Inter-annotator agreement: 46/72 = 0.639 [0.52, 0.74], Cohen's kappa = 0.572
+Each annotator against the benchmark label: kappa 0.510 (annotator 1), 0.657 (annotator 2)
+'none_of_these': annotator 1 7, annotator 2 7, both 3
+Intervals: 95% Wilson. 'or second' also counts a match of the optional second class.
+Agreement with the benchmark label:
+  all                          n= 72  ann. 1 0.58 [0.47,0.69] (or second 0.62); ann. 2 0.71 [0.59,0.80] (or second 0.83); both agree on 46: 37 = label, 9 = another label
+  source smartbugs             n= 24  ann. 1 0.88 [0.69,0.96] (or second 0.92); ann. 2 1.00 [0.86,1.00] (or second 1.00); both agree on 21: 21 = label, 0 = another label
+  source cgt                   n= 48  ann. 1 0.44 [0.31,0.58] (or second 0.48); ann. 2 0.56 [0.42,0.69] (or second 0.75); both agree on 25: 16 = label, 9 = another label
+  tier 1                       n= 24  ann. 1 0.88 [0.69,0.96] (or second 0.92); ann. 2 1.00 [0.86,1.00] (or second 1.00); both agree on 21: 21 = label, 0 = another label
+  tier 2                       n= 44  ann. 1 0.43 [0.30,0.58] (or second 0.48); ann. 2 0.57 [0.42,0.70] (or second 0.77); both agree on 23: 14 = label, 9 = another label
+  tier 3                       n=  4  ann. 1 0.50 [0.15,0.85] (or second 0.50); ann. 2 0.50 [0.15,0.85] (or second 0.50); both agree on 2: 2 = label, 0 = another label
+  class access_control         n= 12  ann. 1 1.00 [0.76,1.00] (or second 1.00); ann. 2 0.92 [0.65,0.99] (or second 0.92); both agree on 11: 11 = label, 0 = another label
+  class arithmetic             n= 12  ann. 1 0.50 [0.25,0.75] (or second 0.67); ann. 2 0.58 [0.32,0.81] (or second 0.83); both agree on 8: 5 = label, 3 = another label
+  class front_running          n= 12  ann. 1 0.25 [0.09,0.53] (or second 0.33); ann. 2 0.67 [0.39,0.86] (or second 0.83); both agree on 4: 2 = label, 2 = another label
+  class reentrancy             n= 12  ann. 1 0.33 [0.14,0.61] (or second 0.33); ann. 2 0.50 [0.25,0.75] (or second 0.58); both agree on 7: 4 = label, 3 = another label
+  class time_manipulation      n= 12  ann. 1 0.67 [0.39,0.86] (or second 0.67); ann. 2 0.58 [0.32,0.81] (or second 0.83); both agree on 7: 6 = label, 1 = another label
+  class unchecked_low_level_calls n= 12  ann. 1 0.75 [0.47,0.91] (or second 0.75); ann. 2 1.00 [0.76,1.00] (or second 1.00); both agree on 9: 9 = label, 0 = another label
+  lower confidence 1           n= 16  ann. 1 0.44 [0.23,0.67] (or second 0.44); ann. 2 0.50 [0.28,0.72] (or second 0.81); both agree on 7: 5 = label, 2 = another label
+  lower confidence 2           n= 36  ann. 1 0.47 [0.32,0.63] (or second 0.56); ann. 2 0.69 [0.53,0.82] (or second 0.81); both agree on 19: 14 = label, 5 = another label
+  lower confidence 3           n= 20  ann. 1 0.90 [0.70,0.97] (or second 0.90); ann. 2 0.90 [0.70,0.97] (or second 0.90); both agree on 20: 18 = label, 2 = another label
+
+Both annotators agree on another label (candidates for a label error):
+  A016 cgt__7292adb8d9ce813fd36e7687738e3de2.sol        tier 2  arithmetic -> none_of_these
+  A023 cgt__1c441ae481d5647eebcbfbd62e323c43.sol        tier 2  front_running -> access_control
+  A028 cgt__04045504816e9b4137a6838c8a53dde4.sol        tier 2  reentrancy -> unchecked_low_level_calls
+  A029 cgt__33e0b1fef4e72a4efb6f0fcd049c2da2.sol        tier 2  reentrancy -> front_running
+  A031 cgt__ebf9a12353f50c3020be7a9e435cccd4.sol        tier 2  arithmetic -> none_of_these
+  A035 cgt__6564e9376ca7cd8681e48b4c0cd9895a.sol        tier 2  front_running -> none_of_these
+  A039 cgt__f6ad51a70480782e0cdbac07a7e85167.sol        tier 2  arithmetic -> access_control
+  A055 cgt__6b115ee071fcae948b091496cf35d1e8.sol        tier 2  time_manipulation -> access_control
+  A059 cgt__b33fbc611e61f4a71538b8455f79b496.sol        tier 2  reentrancy -> time_manipulation
+
+Consensus label (both agree) against the benchmark label; rows = benchmark, '-' = annotators disagree
+                             access arithm front_ reentr time_m unchec   none      -
+  access_control                 11      0      0      0      0      0      0      1
+  arithmetic                      1      5      0      0      0      0      2      4
+  front_running                   1      0      2      0      0      0      1      8
+  reentrancy                      0      0      1      4      1      1      0      5
+  time_manipulation               1      0      0      0      6      0      0      5
+  unchecked_low_level_calls       0      0      0      0      0      9      0      3

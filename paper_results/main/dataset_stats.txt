@@ -1,0 +1,46 @@
+==========================================================================
+  UNIFIEDBENCH -- 1080 contracts
+==========================================================================
+  Class                        SolidiFI SmartBugs   CGT RealWorld  Total
+  ----------------------------------------------------------------------
+  access_control                     50        18    45        63    113
+  arithmetic                         50        15   207       222    272
+  front_running                      50         4    89        93    143
+  reentrancy                         50        30    79       109    159
+  time_manipulation                  50         5   116       121    171
+  unchecked_low_level_calls         100        51    71       122    222
+  ----------------------------------------------------------------------
+  TOTAL                             350       123   607       730   1080
+
+  SolidiFI: 350 files from 50 base contracts
+  Clone-family groups: 593 (SolidiFI 35, real-world 558); singletons 472; largest [14, 14, 21, 21, 28]
+  Real-world candidates: 1239 -> included 730, excluded 509
+  Exclusion reasons: {'Excluded (multi_label)': 467, 'Excluded (exact_duplicate)': 42}
+  Excluded multi-label CGT label sets: {'arithmetic+front_running': 146, 'arithmetic+front_running+unchecked_low_level_calls': 145, 'arithmetic+reentrancy': 103, 'arithmetic+front_running+reentrancy': 20, 'arithmetic+front_running+reentrancy+unchecked_low_level_calls': 9, 'access_control+unchecked_low_level_calls': 7, 'reentrancy+unchecked_low_level_calls': 6, 'arithmetic+unchecked_low_level_calls': 6, 'arithmetic+reentrancy+unchecked_low_level_calls': 6, 'front_running+reentrancy': 5, 'front_running+unchecked_low_level_calls': 4, 'time_manipulation+unchecked_low_level_calls': 2, 'access_control+arithmetic+front_running+unchecked_low_level_calls': 2, 'reentrancy': 1, 'unchecked_low_level_calls': 1, 'access_control+reentrancy': 1, 'access_control+arithmetic+front_running+reentrancy': 1, 'access_control+time_manipulation': 1, 'front_running+time_manipulation': 1}
+  Included CGT contracts by originating campaign(s): {'CGT (Zeus)': 225, 'CGT (ContractFuzzer)': 161, 'CGT (EthRacer)': 57, 'CGT (Doublade)': 56, 'CGT (eThor)': 27, 'CGT (CodeSmells)': 22, 'CGT (EverEvolvingG)': 21, 'CGT (JiuZhou)': 16, 'CGT (SWCregistry)': 7, 'CGT (NPChecker)': 5, 'CGT (Zeus+eThor)': 3, 'CGT (CodeSmells+ContractFuzzer)': 2, 'CGT (Doublade+Zeus)': 1, 'CGT (Doublade+NPChecker+Zeus)': 1, 'CGT (CodeSmells+Zeus+eThor)': 1, 'CGT (NotSoSmartC)': 1, 'CGT (NPChecker+Zeus)': 1}
+
+  FOLD TEST-SET DISTRIBUTION, seed 42  (total (solidifi/realworld))
+  ----------------------------------------------------------------------
+  Class                             F1        F2        F3        F4        F5
+  access_control             31(19/12)  17(4/13)   13(5/8) 37(18/19)  15(4/11)
+  arithmetic                 58(19/39)  44(4/40)  63(5/58) 60(18/42)  47(4/43)
+  front_running              44(19/25)  24(4/20)  16(5/11) 38(18/20)  21(4/17)
+  reentrancy                 34(19/15)  29(4/25)  23(5/18) 34(18/16)  39(4/35)
+  time_manipulation          39(19/20)  33(4/29)  23(5/18) 45(18/27)  31(4/27)
+  unchecked_low_level_calls  64(38/26)  30(8/22) 35(10/25) 60(36/24)  33(8/25)
+  ----------------------------------------------------------------------
+  n_test                           270       177       173       274       186
+  test solidifi                    133        28        35       126        28
+  test realworld                   137       149       138       148       158
+
+  Test-fold sizes for every repeat seed:
+    seed 42: [270, 177, 173, 274, 186]
+    seed 43: [268, 164, 183, 166, 299]
+    seed 44: [183, 186, 258, 266, 187]
+    seed 45: [290, 236, 214, 163, 177]
+    seed 46: [178, 257, 218, 258, 169]
+    seed 47: [280, 181, 163, 194, 262]
+    seed 48: [174, 172, 257, 282, 195]
+    seed 49: [161, 176, 265, 167, 311]
+    seed 50: [247, 287, 184, 180, 182]
+    seed 51: [283, 162, 190, 179, 266]

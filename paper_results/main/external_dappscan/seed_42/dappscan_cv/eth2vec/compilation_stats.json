@@ -1,0 +1,10 @@
+{
+  "total": 1472,
+  "compiled": 966,
+  "fallback": 506,
+  "compiled_by_source": {
+    "dappscan": 38,
+    "realworld": 626,
+    "solidifi": 302
+  }
+}

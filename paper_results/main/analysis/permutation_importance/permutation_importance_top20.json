@@ -1,0 +1,122 @@
+{
+  "require_statements": {
+    "rank": 1,
+    "mean_decrease_f1": 0.010709,
+    "std": 0.008364,
+    "feature_type": "static_feature"
+  },
+  "block_timestamp": {
+    "rank": 2,
+    "mean_decrease_f1": 0.008377,
+    "std": 0.00547,
+    "feature_type": "static_feature"
+  },
+  "now_usage": {
+    "rank": 3,
+    "mean_decrease_f1": 0.007703,
+    "std": 0.003601,
+    "feature_type": "static_feature"
+  },
+  "unchecked_math": {
+    "rank": 4,
+    "mean_decrease_f1": 0.006816,
+    "std": 0.009201,
+    "feature_type": "static_feature"
+  },
+  "MiniLM_372": {
+    "rank": 5,
+    "mean_decrease_f1": 0.005628,
+    "std": 0.011081,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_300": {
+    "rank": 6,
+    "mean_decrease_f1": 0.005494,
+    "std": 0.005393,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_98": {
+    "rank": 7,
+    "mean_decrease_f1": 0.004048,
+    "std": 0.007644,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_46": {
+    "rank": 8,
+    "mean_decrease_f1": 0.004033,
+    "std": 0.007219,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_50": {
+    "rank": 9,
+    "mean_decrease_f1": 0.003683,
+    "std": 0.003049,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_265": {
+    "rank": 10,
+    "mean_decrease_f1": 0.003275,
+    "std": 0.008489,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_132": {
+    "rank": 11,
+    "mean_decrease_f1": 0.002947,
+    "std": 0.003805,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_165": {
+    "rank": 12,
+    "mean_decrease_f1": 0.002691,
+    "std": 0.003766,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_348": {
+    "rank": 13,
+    "mean_decrease_f1": 0.002599,
+    "std": 0.004204,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_49": {
+    "rank": 14,
+    "mean_decrease_f1": 0.002467,
+    "std": 0.003325,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_131": {
+    "rank": 15,
+    "mean_decrease_f1": 0.00232,
+    "std": 0.009231,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_29": {
+    "rank": 16,
+    "mean_decrease_f1": 0.002034,
+    "std": 0.007083,
+    "feature_type": "semantic_embedding"
+  },
+  "external_calls": {
+    "rank": 17,
+    "mean_decrease_f1": 0.002017,
+    "std": 0.002817,
+    "feature_type": "static_feature"
+  },
+  "MiniLM_48": {
+    "rank": 18,
+    "mean_decrease_f1": 0.001972,
+    "std": 0.00335,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_329": {
+    "rank": 19,
+    "mean_decrease_f1": 0.001843,
+    "std": 0.006943,
+    "feature_type": "semantic_embedding"
+  },
+  "MiniLM_241": {
+    "rank": 20,
+    "mean_decrease_f1": 0.001824,
+    "std": 0.002535,
+    "feature_type": "semantic_embedding"
+  }
+}

@@ -1,0 +1,37 @@
+smartbugs: 123 contracts, 107 matched in CGT, 36 also assessed by another campaign
+  confirmed by another campaign: 30; contradicted only: 0; confirmed and contradicted: 0; other campaigns assessed other classes only: 6
+  by class (assessed / confirmed / contradicted): access_control: 11/6/0, arithmetic: 8/7/0, front_running: 2/2/0, reentrancy: 5/5/0, time_manipulation: 0/0/0, unchecked_low_level_calls: 10/10/0
+  campaigns: {'SWCregistry': 18, 'NotSoSmartC': 6, 'Doublade': 7, 'ContractFuzzer': 8}
+cgt: 607 contracts, 607 matched in CGT, 156 also assessed by another campaign
+  confirmed by another campaign: 0; contradicted only: 29; confirmed and contradicted: 0; other campaigns assessed other classes only: 127
+  by class (assessed / confirmed / contradicted): access_control: 1/0/0, arithmetic: 90/0/0, front_running: 16/0/0, reentrancy: 29/0/23, time_manipulation: 8/0/0, unchecked_low_level_calls: 12/0/6
+  campaigns: {'eThor': 107, 'Zeus': 35, 'CodeSmells': 17, 'SBcurated': 1, 'NPChecker': 7, 'Doublade': 3, 'EverEvolvingG': 2, 'EthRacer': 2, 'NotSoSmartC': 1, 'ContractFuzzer': 1}
+    contradicted: cgt__04260850c2b912fffccfdf966c6d5be8.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__122b525afcf7856fb49713ec903fab2a.sol (unchecked_low_level_calls) by ['Zeus']; confirmed by []
+    contradicted: cgt__128276820c8c0ab59833175062042fde.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__2596839d2345f66c2722d4cfed4eec5e.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__2f08b4ce59feb4eda77691f6e1db5916.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__38b97a70b19344066e6864e68d326d89.sol (reentrancy) by ['NPChecker', 'Zeus']; confirmed by []
+    contradicted: cgt__3ad8ca0d65457183607db655ec5515fc.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__4c920c9cefd9145883d34f280b7eefb1.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__5e89d370d960a66fd93a6379340fd394.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__7ad48449b789a2e5b2af6df909aa06de.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__82f07116ae65b2cfbb79bb9b0b985a56.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__8372aa42ea0ab6ba3902779e207fe299.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__893c6ea4518839a4473b4986766db2b8.sol (unchecked_low_level_calls) by ['Zeus']; confirmed by []
+    contradicted: cgt__8d4ca61d5436b206bb6bf79dd195e0dd.sol (reentrancy) by ['NPChecker', 'Zeus']; confirmed by []
+    contradicted: cgt__9771fd04b2f53e344bbe3e9d57f4d2a5.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__a4315e02b5935fa4c9a313e71d442de8.sol (unchecked_low_level_calls) by ['Zeus']; confirmed by []
+    contradicted: cgt__a7e4b0b5625d1b9c3141bae27c9859b8.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__ae25d8db7078f0326a84d9d81d9c5717.sol (reentrancy) by ['NPChecker', 'Zeus']; confirmed by []
+    contradicted: cgt__bf37c4c55b5124bc418efd7418d249f0.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__bf67c31c3dc1e827ccf49d883ce3bbc0.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__c3c0b21ed74dbcf384fbd1185413bbe8.sol (unchecked_low_level_calls) by ['Zeus']; confirmed by []
+    contradicted: cgt__c57b05b71072e5fca179a077a3a8c2c2.sol (reentrancy) by ['CodeSmells']; confirmed by []
+    contradicted: cgt__cf38068ebfa6ce6d261925c809d7afe2.sol (unchecked_low_level_calls) by ['Zeus']; confirmed by []
+    contradicted: cgt__cf7b258dc649a0b4df1aa8ff416ff977.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__d60ec58f0a89005f2905c62603bda99a.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__d89b63cc266d62a8e318aef84870aead.sol (unchecked_low_level_calls) by ['CodeSmells']; confirmed by []
+    contradicted: cgt__eebbd1de0bd005402b5dde75513c45f6.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__f40afd3fefac7bcb1b05c424d48579a7.sol (reentrancy) by ['Zeus']; confirmed by []
+    contradicted: cgt__fd99f97e9af292017a88847128fef39a.sol (reentrancy) by ['Zeus']; confirmed by []

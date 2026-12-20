@@ -1,0 +1,48 @@
+Run: results/main  seeds [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]  folds 50
+Folds missing a class among ALL test contracts: 0 of 50
+Folds whose REAL-WORLD part misses at least one class: 0 of 50; missing per class: {}
+test/train ratio: mean 0.254, max 0.404
+
+Check: 'union' reproduces the stored per-fold real-world macro-F1 (max abs diff 0.00e+00)
+
+Fold-level REAL-WORLD macro-F1: SmartBERT minus each model; corrected resampled t, Holm over the 7 comparisons with SmartBERT
+  convention = union
+    vs                 mean F1 (model)     diff  p_holm (mean)  p_holm (max)
+    XGBoost (fused)              0.561   +0.074          0.022         0.077
+    SmartEmbed (W2V+RF)           0.496   +0.139          0.001         0.012
+    ETH2Vec (D2V+SVM)            0.423   +0.212         <0.001        <0.001
+    DeepSolid                    0.449   +0.185         <0.001        <0.001
+    HybridVulDetect              0.458   +0.176         <0.001        <0.001
+    CodeBERT                     0.616   +0.018          0.473         0.564
+    GNN (Contract-GCN)           0.540   +0.094          0.008         0.043
+    (SmartBERT mean fold real-world F1: 0.634)
+  convention = fixed6
+    vs                 mean F1 (model)     diff  p_holm (mean)  p_holm (max)
+    XGBoost (fused)              0.561   +0.074          0.022         0.077
+    SmartEmbed (W2V+RF)           0.496   +0.139          0.001         0.012
+    ETH2Vec (D2V+SVM)            0.423   +0.212         <0.001        <0.001
+    DeepSolid                    0.449   +0.185         <0.001        <0.001
+    HybridVulDetect              0.458   +0.176         <0.001        <0.001
+    CodeBERT                     0.616   +0.018          0.473         0.564
+    GNN (Contract-GCN)           0.540   +0.094          0.008         0.043
+    (SmartBERT mean fold real-world F1: 0.634)
+  convention = truth
+    vs                 mean F1 (model)     diff  p_holm (mean)  p_holm (max)
+    XGBoost (fused)              0.561   +0.074          0.022         0.077
+    SmartEmbed (W2V+RF)           0.496   +0.139          0.001         0.012
+    ETH2Vec (D2V+SVM)            0.423   +0.212         <0.001        <0.001
+    DeepSolid                    0.449   +0.185         <0.001        <0.001
+    HybridVulDetect              0.458   +0.176         <0.001        <0.001
+    CodeBERT                     0.616   +0.018          0.473         0.564
+    GNN (Contract-GCN)           0.540   +0.094          0.008         0.043
+    (SmartBERT mean fold real-world F1: 0.634)
+
+Per-repeat comparisons (10 repeats; descriptive, no test: repeats re-split the same contracts)
+  vs                   overall fold-mean: diff [min,max]   wins     pooled real-world: diff [min,max]   wins
+  XGBoost (fused)                +0.053 [+0.034, +0.073]  10/10               +0.073 [+0.044, +0.102]  10/10
+  SmartEmbed (W2V+RF)             +0.101 [+0.074, +0.124]  10/10               +0.136 [+0.096, +0.173]  10/10
+  ETH2Vec (D2V+SVM)              +0.186 [+0.167, +0.210]  10/10               +0.211 [+0.172, +0.254]  10/10
+  DeepSolid                      +0.138 [+0.115, +0.168]  10/10               +0.184 [+0.159, +0.220]  10/10
+  HybridVulDetect                +0.123 [+0.091, +0.150]  10/10               +0.176 [+0.132, +0.217]  10/10
+  CodeBERT                       +0.008 [-0.012, +0.023]   8/10               +0.018 [-0.009, +0.040]   9/10
+  GNN (Contract-GCN)             +0.066 [+0.044, +0.093]  10/10               +0.093 [+0.062, +0.138]  10/10

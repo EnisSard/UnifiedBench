@@ -1,0 +1,35 @@
+
+-- Top-10 Permutation-Important Features ----------------------------
+  Rank   Feature                                    Mean dF1       Std  Type
+  ------------------------------------------------------------------------
+  1      require_statements                           0.0107    0.0084  static
+  2      block_timestamp                              0.0084    0.0055  static
+  3      now_usage                                    0.0077    0.0036  static
+  4      unchecked_math                               0.0068    0.0092  static
+  5      MiniLM_372                                   0.0056    0.0111  semantic
+  6      MiniLM_300                                   0.0055    0.0054  semantic
+  7      MiniLM_98                                    0.0040    0.0076  semantic
+  8      MiniLM_46                                    0.0040    0.0072  semantic
+  9      MiniLM_50                                    0.0037    0.0030  semantic
+  10     MiniLM_265                                   0.0033    0.0085  semantic
+
+  Baseline macro-F1 (mean over held-out folds): 0.6948
+  Interpretation: features with mean decrease > 0 are predictive;
+  negative values indicate the feature adds noise.
+
+-- Static features in the top 20: contracts in which they occur (count > 0) --
+  require_statements (rank 1)
+    SolidiFI    all 346/350; access_control 50/50, arithmetic 50/50, front_running 50/50, reentrancy 50/50, time_manipulation 49/50, unchecked_low_level_calls 97/100
+    real-world  all 305/730; access_control 45/63, arithmetic 10/222, front_running 39/93, reentrancy 39/109, time_manipulation 101/121, unchecked_low_level_calls 71/122
+  block_timestamp (rank 2)
+    SolidiFI    all 56/350; access_control 1/50, arithmetic 1/50, front_running 1/50, reentrancy 1/50, time_manipulation 50/50, unchecked_low_level_calls 2/100
+    real-world  all 48/730; access_control 3/63, arithmetic 7/222, front_running 5/93, reentrancy 3/109, time_manipulation 23/121, unchecked_low_level_calls 7/122
+  now_usage (rank 3)
+    SolidiFI    all 169/350; access_control 14/50, arithmetic 50/50, front_running 14/50, reentrancy 14/50, time_manipulation 49/50, unchecked_low_level_calls 28/100
+    real-world  all 243/730; access_control 13/63, arithmetic 39/222, front_running 18/93, reentrancy 39/109, time_manipulation 100/121, unchecked_low_level_calls 34/122
+  unchecked_math (rank 4)
+    SolidiFI    all 208/350; access_control 15/50, arithmetic 50/50, front_running 15/50, reentrancy 50/50, time_manipulation 15/50, unchecked_low_level_calls 63/100
+    real-world  all 372/730; access_control 13/63, arithmetic 124/222, front_running 47/93, reentrancy 67/109, time_manipulation 64/121, unchecked_low_level_calls 57/122
+  external_calls (rank 17)
+    SolidiFI    all 0/350; access_control 0/50, arithmetic 0/50, front_running 0/50, reentrancy 0/50, time_manipulation 0/50, unchecked_low_level_calls 0/100
+    real-world  all 31/730; access_control 0/63, arithmetic 1/222, front_running 0/93, reentrancy 3/109, time_manipulation 1/121, unchecked_low_level_calls 26/122

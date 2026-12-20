@@ -1,0 +1,1632 @@
+{
+  "xgboost": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.05603448275862069,
+        "macro_f1": 0.04970361882126587,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.05172413793103448,
+        "macro_f1": 0.0404368001991092,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.05603448275862069,
+        "macro_f1": 0.052689184876680735,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.147239263803681,
+        "macro_f1": 0.12569519924998784,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.13496932515337423,
+        "macro_f1": 0.11603063962656524,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.13496932515337423,
+        "macro_f1": 0.1172621667201613,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.2413793103448276,
+        "macro_f1": 0.11201079622132254,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.1896551724137931,
+        "macro_f1": 0.10555555555555556,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.20689655172413793,
+        "macro_f1": 0.10175438596491228,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.12,
+        "macro_f1": 0.0625,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.08,
+        "macro_f1": 0.041666666666666664,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.08,
+        "macro_f1": 0.047619047619047616,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.09523809523809523,
+        "macro_f1": 0.07936507936507936,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "smartembed": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.034482758620689655,
+        "macro_f1": 0.03180593568251796,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.05172413793103448,
+        "macro_f1": 0.04631860880744488,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.04741379310344827,
+        "macro_f1": 0.03860898151262084,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.0736196319018405,
+        "macro_f1": 0.11981922398589066,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.07975460122699386,
+        "macro_f1": 0.11012015359841447,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.06134969325153374,
+        "macro_f1": 0.08019023013990913,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.13793103448275862,
+        "macro_f1": 0.12810457516339868,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.1724137931034483,
+        "macro_f1": 0.1383838383838384,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.10344827586206896,
+        "macro_f1": 0.10521390374331552,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.16,
+        "macro_f1": 0.08888888888888888,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.32,
+        "macro_f1": 0.19757085020242915,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.16,
+        "macro_f1": 0.10303030303030303,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.09523809523809523,
+        "macro_f1": 0.03333333333333333,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.09523809523809523,
+        "macro_f1": 0.03333333333333333,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.09523809523809523,
+        "macro_f1": 0.04,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "eth2vec": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.05603448275862069,
+        "macro_f1": 0.05999246507498148,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.05603448275862069,
+        "macro_f1": 0.054714566479272364,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.04741379310344827,
+        "macro_f1": 0.0391758778855553,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.08588957055214724,
+        "macro_f1": 0.1138188608776844,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.09815950920245399,
+        "macro_f1": 0.11673328412026361,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.09815950920245399,
+        "macro_f1": 0.13454200120866786,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.1206896551724138,
+        "macro_f1": 0.10568488529014845,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.08620689655172414,
+        "macro_f1": 0.0786168521462639,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.1206896551724138,
+        "macro_f1": 0.10985155195681512,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.0967741935483871,
+        "macro_f1": 0.03529411764705882,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.06451612903225806,
+        "macro_f1": 0.024242424242424242,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.06451612903225806,
+        "macro_f1": 0.024242424242424242,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.38095238095238093,
+        "macro_f1": 0.30000000000000004,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.22315789473684208,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.22315789473684208,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "deepsolid": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.15948275862068967,
+        "macro_f1": 0.080103668261563,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.11637931034482758,
+        "macro_f1": 0.07089461344051642,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.11637931034482758,
+        "macro_f1": 0.06568059133848608,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.0736196319018405,
+        "macro_f1": 0.08391011393552285,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.12883435582822086,
+        "macro_f1": 0.11982825917252145,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.12269938650306748,
+        "macro_f1": 0.1067149811769611,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.1206896551724138,
+        "macro_f1": 0.09423687423687423,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.08620689655172414,
+        "macro_f1": 0.06944444444444445,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.06896551724137931,
+        "macro_f1": 0.07792207792207792,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.0967741935483871,
+        "macro_f1": 0.03529411764705882,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.16129032258064516,
+        "macro_f1": 0.05555555555555556,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.12903225806451613,
+        "macro_f1": 0.045714285714285714,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.14285714285714285,
+        "macro_f1": 0.11111111111111112,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.19047619047619047,
+        "macro_f1": 0.14352941176470588,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.19047619047619047,
+        "macro_f1": 0.1568627450980392,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "hybridvuldetect": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.1336206896551724,
+        "macro_f1": 0.06729626261490936,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.11637931034482758,
+        "macro_f1": 0.06818702682965673,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.09913793103448276,
+        "macro_f1": 0.05835769579106054,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.11042944785276074,
+        "macro_f1": 0.11744096012388694,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.1411042944785276,
+        "macro_f1": 0.1269037479490441,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.1165644171779141,
+        "macro_f1": 0.09902995683981798,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.08620689655172414,
+        "macro_f1": 0.07448107448107448,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.06896551724137931,
+        "macro_f1": 0.06774628879892038,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.1206896551724138,
+        "macro_f1": 0.10385739991003147,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.03225806451612903,
+        "macro_f1": 0.0125,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.0967741935483871,
+        "macro_f1": 0.03529411764705882,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.12903225806451613,
+        "macro_f1": 0.045714285714285714,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.14285714285714285,
+        "macro_f1": 0.10185185185185186,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.23809523809523808,
+        "macro_f1": 0.13703703703703704,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.14285714285714285,
+        "macro_f1": 0.09999999999999999,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "gnn": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.10775862068965517,
+        "macro_f1": 0.06984232242852932,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.11206896551724138,
+        "macro_f1": 0.06464830224519767,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.09482758620689655,
+        "macro_f1": 0.06112401600206479,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.08588957055214724,
+        "macro_f1": 0.10348836154995573,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.12883435582822086,
+        "macro_f1": 0.13543110033982245,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.12269938650306748,
+        "macro_f1": 0.13508842631529763,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.22413793103448276,
+        "macro_f1": 0.16826156299840508,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.2413793103448276,
+        "macro_f1": 0.1797120708748616,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.1896551724137931,
+        "macro_f1": 0.13383838383838384,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.017543859649122806,
+        "macro_f1": 0.005747126436781609,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.05263157894736842,
+        "macro_f1": 0.016666666666666666,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.017543859649122806,
+        "macro_f1": 0.006896551724137931,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.12903225806451613,
+        "macro_f1": 0.03809523809523809,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.12903225806451613,
+        "macro_f1": 0.045714285714285714,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.16129032258064516,
+        "macro_f1": 0.06944444444444445,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.12,
+        "macro_f1": 0.05882352941176471,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.16,
+        "macro_f1": 0.0784313725490196,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.16,
+        "macro_f1": 0.0784313725490196,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.2857142857142857,
+        "macro_f1": 0.25882352941176473,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.2857142857142857,
+        "macro_f1": 0.2070588235294118,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.19047619047619047,
+        "macro_f1": 0.12030075187969924,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "smartbert": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.07327586206896551,
+        "macro_f1": 0.07059208240112762,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.07327586206896551,
+        "macro_f1": 0.04840257462154729,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.06465517241379311,
+        "macro_f1": 0.04704149466054228,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.1165644171779141,
+        "macro_f1": 0.15112379460205547,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.12269938650306748,
+        "macro_f1": 0.14424514404916447,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.11042944785276074,
+        "macro_f1": 0.10770384038749857,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.39655172413793105,
+        "macro_f1": 0.23112073112073114,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.3448275862068966,
+        "macro_f1": 0.21473429951690823,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.39655172413793105,
+        "macro_f1": 0.22726626882637113,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.0967741935483871,
+        "macro_f1": 0.03529411764705882,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.1935483870967742,
+        "macro_f1": 0.06486486486486487,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.0967741935483871,
+        "macro_f1": 0.03529411764705882,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.32,
+        "macro_f1": 0.16951566951566951,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.24,
+        "macro_f1": 0.1228956228956229,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.36,
+        "macro_f1": 0.18783068783068782,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.09523809523809523,
+        "macro_f1": 0.08333333333333333,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.19047619047619047,
+        "macro_f1": 0.145,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.09523809523809523,
+        "macro_f1": 0.0625,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "codebert": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.0603448275862069,
+        "macro_f1": 0.04084815744479609,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.07758620689655173,
+        "macro_f1": 0.04779546846295163,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0603448275862069,
+        "macro_f1": 0.04111288321814638,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.1411042944785276,
+        "macro_f1": 0.18675963412805519,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.12883435582822086,
+        "macro_f1": 0.16041979010494753,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.1165644171779141,
+        "macro_f1": 0.13869289507438176,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.27586206896551724,
+        "macro_f1": 0.16204200978637068,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.29310344827586204,
+        "macro_f1": 0.1977124183006536,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.2413793103448276,
+        "macro_f1": 0.15929850200949944,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.12903225806451613,
+        "macro_f1": 0.045714285714285714,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.0967741935483871,
+        "macro_f1": 0.03529411764705882,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.16,
+        "macro_f1": 0.0784313725490196,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.12,
+        "macro_f1": 0.07936507936507936,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.24,
+        "macro_f1": 0.12573099415204678,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.2857142857142857,
+        "macro_f1": 0.17254901960784316,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.14285714285714285,
+        "macro_f1": 0.1042016806722689,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.14285714285714285,
+        "macro_f1": 0.1042016806722689,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "tfidf_lr": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.02586206896551724,
+        "macro_f1": 0.053709508881922684,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.02586206896551724,
+        "macro_f1": 0.053709508881922684,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.02586206896551724,
+        "macro_f1": 0.053709508881922684,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.0736196319018405,
+        "macro_f1": 0.10876799362556484,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.0736196319018405,
+        "macro_f1": 0.10876799362556484,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.0736196319018405,
+        "macro_f1": 0.10876799362556484,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.1724137931034483,
+        "macro_f1": 0.14814814814814814,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.1724137931034483,
+        "macro_f1": 0.14814814814814814,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.1724137931034483,
+        "macro_f1": 0.14814814814814814,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.12,
+        "macro_f1": 0.08,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.12,
+        "macro_f1": 0.08,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.12,
+        "macro_f1": 0.08,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.2833333333333333,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.2833333333333333,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.2833333333333333,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  },
+  "static_xgb": {
+    "Zeus": {
+      "42": {
+        "accuracy": 0.04310344827586207,
+        "macro_f1": 0.028509609122294128,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.04741379310344827,
+        "macro_f1": 0.031107273076184994,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.05603448275862069,
+        "macro_f1": 0.03619131350587387,
+        "n_test": 232,
+        "n_train": 845,
+        "dropped_clone_members": 3
+      }
+    },
+    "ContractFuzzer": {
+      "42": {
+        "accuracy": 0.1901840490797546,
+        "macro_f1": 0.16402116402116404,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "43": {
+        "accuracy": 0.18404907975460122,
+        "macro_f1": 0.15009393432917054,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      },
+      "44": {
+        "accuracy": 0.1901840490797546,
+        "macro_f1": 0.15604418132576467,
+        "n_test": 163,
+        "n_train": 909,
+        "dropped_clone_members": 8
+      }
+    },
+    "Doublade": {
+      "42": {
+        "accuracy": 0.2413793103448276,
+        "macro_f1": 0.14874708624708624,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "43": {
+        "accuracy": 0.25862068965517243,
+        "macro_f1": 0.17176629517055045,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      },
+      "44": {
+        "accuracy": 0.27586206896551724,
+        "macro_f1": 0.19710144927536233,
+        "n_test": 58,
+        "n_train": 1012,
+        "dropped_clone_members": 10
+      }
+    },
+    "EthRacer": {
+      "42": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "43": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      },
+      "44": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n_test": 57,
+        "n_train": 1020,
+        "dropped_clone_members": 3
+      }
+    },
+    "eThor": {
+      "42": {
+        "accuracy": 0.03225806451612903,
+        "macro_f1": 0.0125,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "43": {
+        "accuracy": 0.03225806451612903,
+        "macro_f1": 0.0125,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      },
+      "44": {
+        "accuracy": 0.03225806451612903,
+        "macro_f1": 0.0125,
+        "n_test": 31,
+        "n_train": 1042,
+        "dropped_clone_members": 7
+      }
+    },
+    "CodeSmells": {
+      "42": {
+        "accuracy": 0.24,
+        "macro_f1": 0.11823361823361823,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "43": {
+        "accuracy": 0.12,
+        "macro_f1": 0.07008547008547009,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      },
+      "44": {
+        "accuracy": 0.16,
+        "macro_f1": 0.08814102564102565,
+        "n_test": 25,
+        "n_train": 1049,
+        "dropped_clone_members": 6
+      }
+    },
+    "EverEvolvingG": {
+      "42": {
+        "accuracy": 0.09523809523809523,
+        "macro_f1": 0.04444444444444444,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "43": {
+        "accuracy": 0.09523809523809523,
+        "macro_f1": 0.0392156862745098,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      },
+      "44": {
+        "accuracy": 0.14285714285714285,
+        "macro_f1": 0.06315789473684211,
+        "n_test": 21,
+        "n_train": 1058,
+        "dropped_clone_members": 1
+      }
+    }
+  }
+}

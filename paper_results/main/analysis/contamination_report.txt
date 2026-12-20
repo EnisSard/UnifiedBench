@@ -1,0 +1,26 @@
+SmartBERT masked-LM loss (nats/token, 15% masked, up to 6 chunks) and classification accuracy
+subset          n  median loss               IQR  share < 0.3
+solidifi      350        0.745       0.632-0.877         0.00
+smartbugs     123        1.021       0.786-1.552         0.09
+cgt           607        0.794       0.607-1.029         0.02
+
+Real-world contracts by SmartBERT loss quartile (Q1 = most familiar); accuracy mean over 10 repeats
+quartile      n        loss range  SmartBERT acc  CodeBERT acc  advantage
+Q1          183         0.12-0.62          0.597         0.581     +0.015
+Q2          182         0.62-0.82          0.612         0.636     -0.025
+Q3          182         0.82-1.09          0.652         0.663     -0.010
+Q4          183         1.09-5.69          0.760         0.712     +0.048
+Spearman(loss, SmartBERT-CodeBERT accuracy advantage) over real-world contracts: rho=+0.056, p=0.132
+
+Does the loss detect membership? Real-world contracts, exposed = address in SmartBERT's listed training data or >= thr of the token 5-grams in one of its contracts (smartbert_overlap.csv).
+AUC = probability that an exposed contract has a LOWER loss than an unexposed one (0.5 = no separation).
+subset       thr  exposed  unexposed   median loss exp / unexp     AUC
+real-world   0.3      616        114             0.814 / 0.877   0.592  (p=0.00181)
+real-world   0.5      580        150             0.803 / 0.975   0.636  (p=2.85e-07)
+real-world   0.7      551        179             0.788 / 0.978   0.658  (p=1.92e-10)
+SmartBugs    0.3      100         23             0.961 / 1.299   0.660  (p=0.0168)
+SmartBugs    0.5       87         36             0.929 / 1.437   0.731  (p=5.92e-05)
+SmartBugs    0.7       78         45             0.895 / 1.538   0.791  (p=7.92e-08)
+CGT          0.3      516         91             0.785 / 0.822   0.570  (p=0.0319)
+CGT          0.5      493        114             0.779 / 0.840   0.597  (p=0.00128)
+CGT          0.7      473        134             0.774 / 0.846   0.608  (p=0.000131)

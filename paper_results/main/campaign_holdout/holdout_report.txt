@@ -1,0 +1,39 @@
+Campaign hold-out (seeds [42, 43, 44]): score on the held-out campaign vs the same contracts in the main run
+score = accuracy for single-class campaigns, macro-F1 otherwise; 'in CV' = main-run out-of-fold, same seeds
+
+  campaign           n  classes (share of main class)             score   SmartBERT    CodeBERT   TF-IDF+LR     XGBoost  Static XGB         GNN  SmartEmbed  HybridVulD   DeepSolid     ETH2Vec    mean
+  Zeus             232  arithm 190, front_ 27, reentr 10, unch    in CV        0.31        0.27        0.39        0.20        0.22        0.23        0.25        0.21        0.22        0.24    0.26
+                                                               held out        0.06        0.04        0.05        0.05        0.03        0.07        0.04        0.06        0.07        0.05    0.05
+  ContractFuzzer   163  time_m 112, access 23, unchec 19, reen    in CV        0.46        0.44        0.40        0.41        0.42        0.34        0.33        0.30        0.31        0.35    0.38
+                                                               held out        0.13        0.16        0.11        0.12        0.16        0.12        0.10        0.11        0.10        0.12    0.12
+  Doublade          58  unchec 36, reentr 14, access 8 (62%)      in CV        0.22        0.25        0.20        0.18        0.17        0.22        0.15        0.09        0.09        0.18    0.17
+                                                               held out        0.22        0.17        0.15        0.11        0.17        0.16        0.12        0.08        0.08        0.10    0.14
+  EthRacer          57  front_ 57 (100%)                          in CV        0.60        0.59        0.60        0.54        0.46        0.58        0.39        0.55        0.52        0.36    0.52
+                                                               held out        0.00        0.00        0.00        0.00        0.00        0.03        0.00        0.00        0.00        0.00    0.00
+  eThor             31  reentr 31 (100%)                          in CV        0.52        0.32        0.37        0.31        0.20        0.53        0.26        0.41        0.41        0.16    0.35
+                                                               held out        0.13        0.08        0.00        0.00        0.03        0.14        0.00        0.09        0.13        0.08    0.07
+  CodeSmells        25  unchec 12, reentr 10, access 3 (48%)      in CV        0.13        0.09        0.10        0.05        0.10        0.09        0.15        0.00        0.02        0.00    0.07
+                                                               held out        0.16        0.09        0.08        0.05        0.09        0.07        0.13        0.00        0.00        0.00    0.07
+  EverEvolvingG     21  arithm 15, reentr 6 (71%)                 in CV        0.10        0.12        0.37        0.05        0.07        0.20        0.11        0.11        0.12        0.24    0.15
+                                                               held out        0.10        0.13        0.28        0.03        0.05        0.20        0.04        0.11        0.14        0.25    0.13
+
+  Mean over the campaigns (same score per campaign), in CV -> held out:
+    SmartBERT       0.33 -> 0.11  (-0.22)
+    CodeBERT        0.30 -> 0.10  (-0.20)
+    TF-IDF+LR       0.35 -> 0.10  (-0.25)
+    XGBoost         0.25 -> 0.05  (-0.20)
+    Static XGB      0.23 -> 0.08  (-0.16)
+    GNN             0.31 -> 0.11  (-0.20)
+    SmartEmbed      0.23 -> 0.06  (-0.17)
+    HybridVulDetect 0.24 -> 0.07  (-0.17)
+    DeepSolid       0.24 -> 0.07  (-0.17)
+    ETH2Vec         0.22 -> 0.09  (-0.13)
+
+  Accuracy, mean over the models, in CV -> held out:
+    Zeus           0.68 -> 0.07
+    ContractFuzzer 0.68 -> 0.12
+    Doublade       0.27 -> 0.19
+    EthRacer       0.52 -> 0.00
+    eThor          0.35 -> 0.07
+    CodeSmells     0.14 -> 0.12
+    EverEvolvingG  0.23 -> 0.18

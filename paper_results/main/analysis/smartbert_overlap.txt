@@ -1,0 +1,33 @@
+SmartBERT-v3 pre-training corpus overlap (92314 dump contracts; token 5-gram containment)
+A contract is EXPOSED if its address is in the corpus or its best containment >= threshold.
+
+threshold 0.3: exposed solidifi 233/350, smartbugs 100/123, cgt 516/607  (address matches 432)
+threshold 0.5: exposed solidifi 100/350, smartbugs 87/123, cgt 493/607  (address matches 432)
+threshold 0.7: exposed solidifi 20/350, smartbugs 78/123, cgt 473/607  (address matches 432)
+
+Real-world macro-F1 by exposure, threshold 0.3, pooled over 10 repeats (95% clone-group bootstrap interval of SmartBERT - CodeBERT):
+  unexposed        n= 114 (SmartBugs 23, CGT 91)  SmartBERT 0.612  CodeBERT 0.534  diff +0.078 [-0.004, +0.164]
+  exposed          n= 616 (SmartBugs 100, CGT 516)  SmartBERT 0.638  CodeBERT 0.629  diff +0.009 [-0.010, +0.030]
+  all real-world   n= 730 (SmartBugs 123, CGT 607)  SmartBERT 0.641  CodeBERT 0.623  diff +0.017 [-0.002, +0.038]
+    unexposed classes: access_control 7, arithmetic 67, front_running 16, reentrancy 11, time_manipulation 8, unchecked_low_level_calls 5
+    unexposed, all models: XGBoost 0.494, SmartEmbed 0.416, ETH2Vec 0.351, DeepSolid 0.450, HybridVulDetect 0.466, CodeBERT 0.534, SmartBERT 0.612, GNN 0.442, TF-IDF+LR (control) 0.594, static XGB (control) 0.577
+    unexposed, SmartBERT - TF-IDF+LR: +0.018 [-0.093, +0.125]
+    unexposed, CodeBERT - TF-IDF+LR: -0.059 [-0.177, +0.045]
+
+Real-world macro-F1 by exposure, threshold 0.5, pooled over 10 repeats (95% clone-group bootstrap interval of SmartBERT - CodeBERT):
+  unexposed        n= 150 (SmartBugs 36, CGT 114)  SmartBERT 0.677  CodeBERT 0.602  diff +0.075 [+0.009, +0.140]
+  exposed          n= 580 (SmartBugs 87, CGT 493)  SmartBERT 0.620  CodeBERT 0.618  diff +0.002 [-0.017, +0.022]
+  all real-world   n= 730 (SmartBugs 123, CGT 607)  SmartBERT 0.641  CodeBERT 0.623  diff +0.017 [-0.002, +0.038]
+    unexposed classes: access_control 18, arithmetic 78, front_running 18, reentrancy 14, time_manipulation 14, unchecked_low_level_calls 8
+    unexposed, all models: XGBoost 0.561, SmartEmbed 0.474, ETH2Vec 0.348, DeepSolid 0.501, HybridVulDetect 0.516, CodeBERT 0.602, SmartBERT 0.677, GNN 0.496, TF-IDF+LR (control) 0.617, static XGB (control) 0.579
+    unexposed, SmartBERT - TF-IDF+LR: +0.060 [-0.023, +0.137]
+    unexposed, CodeBERT - TF-IDF+LR: -0.015 [-0.103, +0.062]
+
+Real-world macro-F1 by exposure, threshold 0.7, pooled over 10 repeats (95% clone-group bootstrap interval of SmartBERT - CodeBERT):
+  unexposed        n= 179 (SmartBugs 45, CGT 134)  SmartBERT 0.687  CodeBERT 0.622  diff +0.065 [+0.009, +0.120]
+  exposed          n= 551 (SmartBugs 78, CGT 473)  SmartBERT 0.605  CodeBERT 0.603  diff +0.002 [-0.019, +0.023]
+  all real-world   n= 730 (SmartBugs 123, CGT 607)  SmartBERT 0.641  CodeBERT 0.623  diff +0.017 [-0.002, +0.038]
+    unexposed classes: access_control 28, arithmetic 89, front_running 19, reentrancy 17, time_manipulation 18, unchecked_low_level_calls 8
+    unexposed, all models: XGBoost 0.582, SmartEmbed 0.513, ETH2Vec 0.375, DeepSolid 0.526, HybridVulDetect 0.537, CodeBERT 0.622, SmartBERT 0.687, GNN 0.518, TF-IDF+LR (control) 0.625, static XGB (control) 0.581
+    unexposed, SmartBERT - TF-IDF+LR: +0.062 [-0.014, +0.135]
+    unexposed, CodeBERT - TF-IDF+LR: -0.003 [-0.078, +0.064]

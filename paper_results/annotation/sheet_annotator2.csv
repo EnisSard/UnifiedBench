@@ -1,0 +1,73 @@
+id,label,confidence,second,notes
+A001,front_running,1,arithmetic,setTokenRate can change price under pending buy(); issuedTokensAmount+tokensAmount unchecked in buy()
+A002,unchecked_low_level_calls,2,time_manipulation,p.investor.send(p.weiAmount) result ignored in refund loop
+A003,none_of_these,2,,standard ZeppelinOS admin upgradeability proxy; nothing found
+A004,front_running,2,unchecked_low_level_calls,play(): second player sees first player's number; send results stored in res but never checked
+A005,front_running,2,,requestKnowledge(): anyone can overwrite requester/hash before proveKnowledge
+A006,reentrancy,3,,Collect(): call.value before acc.balance-=_am
+A007,arithmetic,1,reentrancy,buy(): msg.value*getPrice() and totalSupply+newTokens unchecked; burnTokens totalSupply-=
+A008,access_control,3,,sendTo(): require(tx.origin == owner)
+A009,access_control,3,,suicideSelf(): unprotected selfdestruct
+A010,front_running,1,unchecked_low_level_calls,commit(): first caller becomes recipient; burn/release return send() result
+A011,time_manipulation,2,access_control,withdraw(): now >= withdrawDate where withdrawDate = 1 days (always true)
+A012,access_control,3,,setMerkleRoot(): no access control
+A013,unchecked_low_level_calls,3,,transfer(): caddress.call(...) in loop unchecked
+A014,arithmetic,1,time_manipulation,buyTokens(): weiAmount*price and bonus math unchecked; now-based bonus windows
+A015,access_control,1,,fallback delegatecalls to DelegateProvider(owner).getDelegate()
+A016,none_of_these,1,arithmetic,all sends checked; only unchecked totalDeposit += msg.value
+A017,arithmetic,3,,run(): count -= input
+A018,access_control,2,,fundICO()/refundTokens(): tx.origin authentication
+A019,unchecked_low_level_calls,2,access_control,transferFrom(..._custom_fallback): receiver.call.value(0)(...) unchecked
+A020,arithmetic,3,,transferFrom(): inverted checks (fromBalance <= _value) allow underflow of balances[_from]
+A021,time_manipulation,1,front_running,crowdsale windows/bonus on now; SafeMath used throughout
+A022,access_control,2,,RefStorage newTicket/addReferrer use tx.origin as identity
+A023,access_control,3,,constructor misnamed MyTestWallet7() - anyone can call and become me
+A024,access_control,3,,forward(): unprotected delegatecall to arbitrary callee
+A025,unchecked_low_level_calls,3,,sendMoney(): _target.call.value() unchecked
+A026,front_running,2,,ERC20 approve() race condition; SafeMath otherwise
+A027,reentrancy,3,,CashOut(): call.value before balances-=_am
+A028,unchecked_low_level_calls,2,,execute()/send(): low-level call result only returned
+A029,front_running,3,,collect(): agentCode/receiverCode visible in mempool can be front-run
+A030,access_control,3,,fallback delegatecall(msg.data) to library - setStart overwrites storage
+A031,none_of_these,2,arithmetic,length++ patterns only
+A032,access_control,3,reentrancy,initWallet(): anyone can set creator then migrateTo
+A033,arithmetic,3,,run(): count -= input after first call
+A034,front_running,3,,setReward vs claimReward ordering
+A035,none_of_these,1,reentrancy,burnTokens transfers before price update but uses transfer(); SafeMath
+A036,front_running,2,,approve() race; overflow checks present
+A037,arithmetic,2,time_manipulation,sendTokens/sendTokensRef: balances[_to] += tokens unchecked
+A038,time_manipulation,2,,play(): randomness from sha3(block.timestamp)
+A039,access_control,2,arithmetic,kill(): anyone can selfdestruct when totalTokens==0; create() totalTokens += unchecked
+A040,access_control,3,,withdrawAllAnyone(): unprotected withdrawal
+A041,access_control,1,,fallback delegatecalls into controller with full gas
+A042,front_running,3,,confirm(_code): code visible in mempool, attacker claims emailHash
+A043,unchecked_low_level_calls,3,,withdrawBalance(): send() unchecked
+A044,arithmetic,3,time_manipulation,positiveReward/negativeReward: int256 overflow/negative _value
+A045,reentrancy,3,,withdraw(): call.value before credit-=amount
+A046,arithmetic,3,,transfer(): balanceOf[_to] += _value overflow
+A047,front_running,3,,solve(): solution visible in mempool
+A048,time_manipulation,3,,isSaleFinished(): block.timestamp
+A049,time_manipulation,1,access_control,withdrawByResque/lastChance depend on now windows
+A050,unchecked_low_level_calls,1,,checkDepth(): call.gas() result returned, not checked
+A051,unchecked_low_level_calls,3,,transfer(): caddress.call(...) in loop unchecked
+A052,none_of_these,1,front_running,owner.send checked; tile price can be changed by owner
+A053,unchecked_low_level_calls,2,,__callback(): ethergames.call.value() unchecked
+A054,reentrancy,2,,sell()/purchase(): external token/ETH transfers before info.fill update
+A055,access_control,3,unchecked_low_level_calls,initCapsule(): anyone can set Owner; withdraw send unchecked
+A056,none_of_these,1,front_running,confirm() bound to msg.sender puzzle; sends checked
+A057,arithmetic,2,time_manipulation,fallback: amount*EXCHANGE_RATE; balanceOf += / availableTokens -= unchecked
+A058,unchecked_low_level_calls,3,,takeCapital(): capital_.call.value() unchecked
+A059,time_manipulation,2,,fallback: block.timestamp start/deadline and deadline = block.timestamp
+A060,unchecked_low_level_calls,3,time_manipulation,many .send() results ignored
+A061,time_manipulation,3,,fallback: now % 15 == 0
+A062,unchecked_low_level_calls,3,,to.send / msg.sender.send unchecked
+A063,unchecked_low_level_calls,3,,pay(): deployer.send unchecked
+A064,access_control,3,front_running,constructor misnamed MetaGold(); approve race
+A065,none_of_these,1,unchecked_low_level_calls,send results are checked in split()
+A066,reentrancy,3,,LCOpenTimeout(): token.transfer before delete Channels[_lcID]
+A067,front_running,2,arithmetic,approve() race; initialSupply * 10**decimals unchecked
+A068,reentrancy,3,,Collect(): call.value before balances-=_am
+A069,arithmetic,3,,buy(): numTokens * PRICE_PER_TOKEN overflow
+A070,arithmetic,3,,transferFrom->sell() subtracts from msg.sender balance (underflow)
+A071,time_manipulation,3,unchecked_low_level_calls,randomGen() returns block.timestamp; send unchecked
+A072,access_control,3,,Xply(): tx.origin == Owner then selfdestruct

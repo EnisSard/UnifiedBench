@@ -1,0 +1,382 @@
+{
+  "total_contracts": 1080,
+  "source_totals": {
+    "solidifi": 350,
+    "smartbugs": 123,
+    "cgt": 607
+  },
+  "per_class_per_source": {
+    "access_control": {
+      "solidifi": 50,
+      "smartbugs": 18,
+      "cgt": 45,
+      "realworld": 63,
+      "total": 113
+    },
+    "arithmetic": {
+      "solidifi": 50,
+      "smartbugs": 15,
+      "cgt": 207,
+      "realworld": 222,
+      "total": 272
+    },
+    "front_running": {
+      "solidifi": 50,
+      "smartbugs": 4,
+      "cgt": 89,
+      "realworld": 93,
+      "total": 143
+    },
+    "reentrancy": {
+      "solidifi": 50,
+      "smartbugs": 30,
+      "cgt": 79,
+      "realworld": 109,
+      "total": 159
+    },
+    "time_manipulation": {
+      "solidifi": 50,
+      "smartbugs": 5,
+      "cgt": 116,
+      "realworld": 121,
+      "total": 171
+    },
+    "unchecked_low_level_calls": {
+      "solidifi": 100,
+      "smartbugs": 51,
+      "cgt": 71,
+      "realworld": 122,
+      "total": 222
+    }
+  },
+  "groups": {
+    "total": 593,
+    "solidifi": 35,
+    "realworld": 558,
+    "singletons": 472,
+    "largest": [
+      14,
+      14,
+      21,
+      21,
+      28
+    ],
+    "solidifi_base_contracts": 50
+  },
+  "realworld_candidates": 1239,
+  "realworld_included": 730,
+  "realworld_excluded": 509,
+  "exclusion_reasons": {
+    "Excluded (multi_label)": 467,
+    "Excluded (exact_duplicate)": 42
+  },
+  "excluded_multilabel_label_sets": {
+    "reentrancy": 1,
+    "unchecked_low_level_calls": 1,
+    "arithmetic+front_running": 146,
+    "arithmetic+front_running+unchecked_low_level_calls": 145,
+    "reentrancy+unchecked_low_level_calls": 6,
+    "time_manipulation+unchecked_low_level_calls": 2,
+    "arithmetic+reentrancy": 103,
+    "access_control+unchecked_low_level_calls": 7,
+    "arithmetic+front_running+reentrancy+unchecked_low_level_calls": 9,
+    "arithmetic+front_running+reentrancy": 20,
+    "access_control+reentrancy": 1,
+    "access_control+arithmetic+front_running+reentrancy": 1,
+    "front_running+reentrancy": 5,
+    "arithmetic+unchecked_low_level_calls": 6,
+    "arithmetic+reentrancy+unchecked_low_level_calls": 6,
+    "front_running+unchecked_low_level_calls": 4,
+    "access_control+arithmetic+front_running+unchecked_low_level_calls": 2,
+    "access_control+time_manipulation": 1,
+    "front_running+time_manipulation": 1
+  },
+  "cgt_included_by_origin": {
+    "CGT (Zeus)": 225,
+    "CGT (Doublade)": 56,
+    "CGT (EthRacer)": 57,
+    "CGT (ContractFuzzer)": 161,
+    "CGT (CodeSmells)": 22,
+    "CGT (eThor)": 27,
+    "CGT (Doublade+Zeus)": 1,
+    "CGT (EverEvolvingG)": 21,
+    "CGT (JiuZhou)": 16,
+    "CGT (NPChecker)": 5,
+    "CGT (Zeus+eThor)": 3,
+    "CGT (SWCregistry)": 7,
+    "CGT (Doublade+NPChecker+Zeus)": 1,
+    "CGT (CodeSmells+Zeus+eThor)": 1,
+    "CGT (NotSoSmartC)": 1,
+    "CGT (CodeSmells+ContractFuzzer)": 2,
+    "CGT (NPChecker+Zeus)": 1
+  },
+  "folds_seed_42": [
+    {
+      "fold": 1,
+      "n_train": 810,
+      "n_test": 270,
+      "test_solidifi": 133,
+      "test_realworld": 137,
+      "per_class": {
+        "access_control": {
+          "total": 31,
+          "solidifi": 19,
+          "realworld": 12
+        },
+        "arithmetic": {
+          "total": 58,
+          "solidifi": 19,
+          "realworld": 39
+        },
+        "front_running": {
+          "total": 44,
+          "solidifi": 19,
+          "realworld": 25
+        },
+        "reentrancy": {
+          "total": 34,
+          "solidifi": 19,
+          "realworld": 15
+        },
+        "time_manipulation": {
+          "total": 39,
+          "solidifi": 19,
+          "realworld": 20
+        },
+        "unchecked_low_level_calls": {
+          "total": 64,
+          "solidifi": 38,
+          "realworld": 26
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "n_train": 903,
+      "n_test": 177,
+      "test_solidifi": 28,
+      "test_realworld": 149,
+      "per_class": {
+        "access_control": {
+          "total": 17,
+          "solidifi": 4,
+          "realworld": 13
+        },
+        "arithmetic": {
+          "total": 44,
+          "solidifi": 4,
+          "realworld": 40
+        },
+        "front_running": {
+          "total": 24,
+          "solidifi": 4,
+          "realworld": 20
+        },
+        "reentrancy": {
+          "total": 29,
+          "solidifi": 4,
+          "realworld": 25
+        },
+        "time_manipulation": {
+          "total": 33,
+          "solidifi": 4,
+          "realworld": 29
+        },
+        "unchecked_low_level_calls": {
+          "total": 30,
+          "solidifi": 8,
+          "realworld": 22
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "n_train": 907,
+      "n_test": 173,
+      "test_solidifi": 35,
+      "test_realworld": 138,
+      "per_class": {
+        "access_control": {
+          "total": 13,
+          "solidifi": 5,
+          "realworld": 8
+        },
+        "arithmetic": {
+          "total": 63,
+          "solidifi": 5,
+          "realworld": 58
+        },
+        "front_running": {
+          "total": 16,
+          "solidifi": 5,
+          "realworld": 11
+        },
+        "reentrancy": {
+          "total": 23,
+          "solidifi": 5,
+          "realworld": 18
+        },
+        "time_manipulation": {
+          "total": 23,
+          "solidifi": 5,
+          "realworld": 18
+        },
+        "unchecked_low_level_calls": {
+          "total": 35,
+          "solidifi": 10,
+          "realworld": 25
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "n_train": 806,
+      "n_test": 274,
+      "test_solidifi": 126,
+      "test_realworld": 148,
+      "per_class": {
+        "access_control": {
+          "total": 37,
+          "solidifi": 18,
+          "realworld": 19
+        },
+        "arithmetic": {
+          "total": 60,
+          "solidifi": 18,
+          "realworld": 42
+        },
+        "front_running": {
+          "total": 38,
+          "solidifi": 18,
+          "realworld": 20
+        },
+        "reentrancy": {
+          "total": 34,
+          "solidifi": 18,
+          "realworld": 16
+        },
+        "time_manipulation": {
+          "total": 45,
+          "solidifi": 18,
+          "realworld": 27
+        },
+        "unchecked_low_level_calls": {
+          "total": 60,
+          "solidifi": 36,
+          "realworld": 24
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "n_train": 894,
+      "n_test": 186,
+      "test_solidifi": 28,
+      "test_realworld": 158,
+      "per_class": {
+        "access_control": {
+          "total": 15,
+          "solidifi": 4,
+          "realworld": 11
+        },
+        "arithmetic": {
+          "total": 47,
+          "solidifi": 4,
+          "realworld": 43
+        },
+        "front_running": {
+          "total": 21,
+          "solidifi": 4,
+          "realworld": 17
+        },
+        "reentrancy": {
+          "total": 39,
+          "solidifi": 4,
+          "realworld": 35
+        },
+        "time_manipulation": {
+          "total": 31,
+          "solidifi": 4,
+          "realworld": 27
+        },
+        "unchecked_low_level_calls": {
+          "total": 33,
+          "solidifi": 8,
+          "realworld": 25
+        }
+      }
+    }
+  ],
+  "test_fold_sizes_by_repeat_seed": {
+    "42": [
+      270,
+      177,
+      173,
+      274,
+      186
+    ],
+    "43": [
+      268,
+      164,
+      183,
+      166,
+      299
+    ],
+    "44": [
+      183,
+      186,
+      258,
+      266,
+      187
+    ],
+    "45": [
+      290,
+      236,
+      214,
+      163,
+      177
+    ],
+    "46": [
+      178,
+      257,
+      218,
+      258,
+      169
+    ],
+    "47": [
+      280,
+      181,
+      163,
+      194,
+      262
+    ],
+    "48": [
+      174,
+      172,
+      257,
+      282,
+      195
+    ],
+    "49": [
+      161,
+      176,
+      265,
+      167,
+      311
+    ],
+    "50": [
+      247,
+      287,
+      184,
+      180,
+      182
+    ],
+    "51": [
+      283,
+      162,
+      190,
+      179,
+      266
+    ]
+  }
+}

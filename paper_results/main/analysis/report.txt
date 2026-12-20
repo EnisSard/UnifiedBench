@@ -1,0 +1,193 @@
+====================================================================================================
+  REPEATED STRATIFIED GROUPED 5-FOLD CV   repeats=10 (seeds [42, 43, 44, 45, 46, 47, 48, 49, 50, 51])   fold estimates per model=50   mean n_test/n_train=0.254
+  mean +/- SD over all folds, [95% CI, Nadeau-Bengio corrected t]
+====================================================================================================
+  Model                                       macro-F1                      accuracy                           MCC   s/fold
+  XGBoost (fused)          0.704+/-0.063 [0.638,0.770]   0.715+/-0.057 [0.655,0.774]   0.652+/-0.070 [0.578,0.726]      9.2
+  SmartEmbed (W2V+RF)      0.655+/-0.075 [0.577,0.734]   0.666+/-0.063 [0.599,0.732]   0.590+/-0.081 [0.504,0.676]      3.7
+  ETH2Vec (D2V+SVM)        0.570+/-0.059 [0.508,0.633]   0.585+/-0.049 [0.533,0.636]   0.494+/-0.064 [0.426,0.562]     28.0
+  DeepSolid                0.618+/-0.078 [0.536,0.700]   0.636+/-0.067 [0.566,0.707]   0.569+/-0.079 [0.485,0.652]     13.8
+  HybridVulDetect          0.634+/-0.073 [0.557,0.710]   0.650+/-0.064 [0.583,0.717]   0.584+/-0.075 [0.504,0.663]     13.4
+  CodeBERT                 0.749+/-0.057 [0.689,0.808]   0.755+/-0.051 [0.701,0.809]   0.701+/-0.064 [0.633,0.768]    219.1
+  SmartBERT                0.757+/-0.054 [0.699,0.814]   0.760+/-0.052 [0.705,0.815]   0.708+/-0.065 [0.640,0.776]    218.7
+  GNN (Contract-GCN)       0.690+/-0.063 [0.624,0.756]   0.699+/-0.058 [0.639,0.760]   0.634+/-0.071 [0.560,0.709]     12.4
+
+  Pairwise macro-F1: corrected repeated-CV t-test on paired fold differences, Holm-adjusted
+  -- difference (row - column)
+                          XGBoost (f  SmartEmbed  ETH2Vec (D   DeepSolid  HybridVulD    CodeBERT   SmartBERT  GNN (Contr
+  XGBoost (fused)                 --     +0.048      +0.133*     +0.086*     +0.070*     -0.045      -0.053      +0.013 
+  SmartEmbed (W2V+RF)        -0.048           --     +0.085*     +0.037      +0.022      -0.093*     -0.101*     -0.035 
+  ETH2Vec (D2V+SVM)          -0.133*     -0.085*          --     -0.048      -0.063      -0.179*     -0.186*     -0.120*
+  DeepSolid                  -0.086*     -0.037      +0.048           --     -0.015      -0.131*     -0.138*     -0.072 
+  HybridVulDetect            -0.070*     -0.022      +0.063      +0.015           --     -0.115*     -0.123*     -0.057 
+  CodeBERT                   +0.045      +0.093*     +0.179*     +0.131*     +0.115*          --     -0.008      +0.059 
+  SmartBERT                  +0.053      +0.101*     +0.186*     +0.138*     +0.123*     +0.008           --     +0.066*
+  GNN (Contract-GCN)         -0.013      +0.035      +0.120*     +0.072      +0.057      -0.059      -0.066*          --
+  -- Holm-adjusted p
+                          XGBoost (f  SmartEmbed  ETH2Vec (D   DeepSolid  HybridVulD    CodeBERT   SmartBERT  GNN (Contr
+  XGBoost (fused)                 --       0.274      <0.001       0.023       0.011       0.274       0.147       1.000
+  SmartEmbed (W2V+RF)          0.274          --       0.014       1.000       1.000       0.004       0.008       0.955
+  ETH2Vec (D2V+SVM)           <0.001       0.014          --       0.745       0.206      <0.001      <0.001      <0.001
+  DeepSolid                    0.023       1.000       0.745          --       1.000      <0.001      <0.001       0.147
+  HybridVulDetect              0.011       1.000       0.206       1.000          --       0.001      <0.001       0.206
+  CodeBERT                     0.274       0.004      <0.001      <0.001       0.001          --       1.000       0.094
+  SmartBERT                    0.147       0.008      <0.001      <0.001      <0.001       1.000          --       0.033
+  GNN (Contract-GCN)           1.000       0.955      <0.001       0.147       0.206       0.094       0.033          --
+  (* = Holm-adjusted p < 0.05)
+
+====================================================================================================
+  SOURCE-LEVEL macro-F1 (out-of-fold predictions pooled per repeat, mean over repeats)
+  [95% CI: clone-group bootstrap stratified by source]   gap = real-world - SolidiFI
+====================================================================================================
+  Model                                    all              solidifi             realworld             smartbugs                   cgt                     gap
+  XGBoost (fused)          0.717 [0.682,0.750]   0.973 [0.951,0.989]   0.568 [0.521,0.608]   0.583 [0.474,0.656]   0.519 [0.475,0.559]  -0.405 [-0.455,-0.360]
+  SmartEmbed (W2V+RF)      0.672 [0.632,0.707]   0.933 [0.882,0.972]   0.505 [0.455,0.549]   0.415 [0.316,0.489]   0.472 [0.430,0.512]  -0.428 [-0.495,-0.363]
+  ETH2Vec (D2V+SVM)        0.582 [0.530,0.628]   0.840 [0.752,0.918]   0.430 [0.385,0.469]   0.329 [0.245,0.395]   0.404 [0.362,0.442]  -0.411 [-0.501,-0.314]
+  DeepSolid                0.638 [0.597,0.676]   0.931 [0.892,0.960]   0.456 [0.417,0.492]   0.465 [0.354,0.553]   0.427 [0.389,0.463]  -0.475 [-0.525,-0.423]
+  HybridVulDetect          0.652 [0.612,0.689]   0.951 [0.916,0.976]   0.465 [0.425,0.500]   0.457 [0.345,0.543]   0.439 [0.400,0.475]  -0.486 [-0.535,-0.437]
+  CodeBERT                 0.759 [0.726,0.789]   1.000 [1.000,1.000]   0.623 [0.577,0.663]   0.620 [0.514,0.727]   0.580 [0.535,0.619]  -0.377 [-0.423,-0.337]
+  SmartBERT                0.766 [0.732,0.796]   0.999 [0.998,1.000]   0.641 [0.595,0.680]   0.660 [0.561,0.772]   0.601 [0.557,0.640]  -0.359 [-0.404,-0.319]
+  GNN (Contract-GCN)       0.704 [0.670,0.734]   0.984 [0.958,0.999]   0.547 [0.506,0.582]   0.480 [0.391,0.550]   0.521 [0.480,0.557]  -0.437 [-0.483,-0.395]
+  contracts: all=1080, solidifi=350, realworld=730, smartbugs=123, cgt=607
+  SD over repeats: XGBoost (fused) RW 0.010; SmartEmbed (W2V+RF) RW 0.015; ETH2Vec (D2V+SVM) RW 0.012; DeepSolid RW 0.014; HybridVulDetect RW 0.017; CodeBERT RW 0.008; SmartBERT RW 0.018; GNN (Contract-GCN) RW 0.021
+
+  Paired bootstrap on realworld macro-F1, significant pairs (Holm p < 0.05):
+    ETH2Vec (D2V+SVM) - SmartBERT = -0.211  [-0.264,-0.158]  p_holm=<0.001
+    ETH2Vec (D2V+SVM) - CodeBERT = -0.193  [-0.244,-0.142]  p_holm=<0.001
+    DeepSolid - SmartBERT = -0.184  [-0.224,-0.145]  p_holm=<0.001
+    HybridVulDetect - SmartBERT = -0.176  [-0.216,-0.136]  p_holm=<0.001
+    DeepSolid - CodeBERT = -0.167  [-0.205,-0.128]  p_holm=<0.001
+    HybridVulDetect - CodeBERT = -0.158  [-0.197,-0.120]  p_holm=<0.001
+    XGBoost (fused) - ETH2Vec (D2V+SVM) = +0.138  [+0.094,+0.185]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - SmartBERT = -0.136  [-0.186,-0.086]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - CodeBERT = -0.118  [-0.163,-0.072]  p_holm=<0.001
+    ETH2Vec (D2V+SVM) - GNN (Contract-GCN) = -0.118  [-0.165,-0.072]  p_holm=<0.001
+    XGBoost (fused) - DeepSolid = +0.111  [+0.081,+0.141]  p_holm=<0.001
+    XGBoost (fused) - HybridVulDetect = +0.103  [+0.072,+0.132]  p_holm=<0.001
+    SmartBERT - GNN (Contract-GCN) = +0.093  [+0.061,+0.127]  p_holm=<0.001
+    DeepSolid - GNN (Contract-GCN) = -0.091  [-0.120,-0.062]  p_holm=<0.001
+    HybridVulDetect - GNN (Contract-GCN) = -0.082  [-0.111,-0.053]  p_holm=<0.001
+    CodeBERT - GNN (Contract-GCN) = +0.076  [+0.044,+0.108]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - ETH2Vec (D2V+SVM) = +0.075  [+0.030,+0.117]  p_holm=0.004
+    XGBoost (fused) - SmartBERT = -0.073  [-0.105,-0.041]  p_holm=<0.001
+    XGBoost (fused) - SmartEmbed (W2V+RF) = +0.063  [+0.024,+0.103]  p_holm=0.018
+    XGBoost (fused) - CodeBERT = -0.055  [-0.085,-0.025]  p_holm=0.004
+
+  Paired bootstrap on smartbugs macro-F1, significant pairs (Holm p < 0.05):
+    ETH2Vec (D2V+SVM) - SmartBERT = -0.331  [-0.465,-0.223]  p_holm=<0.001
+    ETH2Vec (D2V+SVM) - CodeBERT = -0.292  [-0.419,-0.180]  p_holm=<0.001
+    XGBoost (fused) - ETH2Vec (D2V+SVM) = +0.255  [+0.162,+0.343]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - SmartBERT = -0.245  [-0.398,-0.128]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - CodeBERT = -0.205  [-0.341,-0.093]  p_holm=0.008
+    HybridVulDetect - SmartBERT = -0.203  [-0.311,-0.120]  p_holm=<0.001
+    DeepSolid - SmartBERT = -0.195  [-0.300,-0.112]  p_holm=<0.001
+    SmartBERT - GNN (Contract-GCN) = +0.180  [+0.107,+0.277]  p_holm=<0.001
+    XGBoost (fused) - SmartEmbed (W2V+RF) = +0.168  [+0.068,+0.264]  p_holm=0.019
+    HybridVulDetect - CodeBERT = -0.163  [-0.277,-0.069]  p_holm=0.015
+    DeepSolid - CodeBERT = -0.155  [-0.268,-0.063]  p_holm=0.015
+    ETH2Vec (D2V+SVM) - GNN (Contract-GCN) = -0.152  [-0.231,-0.073]  p_holm=0.015
+    CodeBERT - GNN (Contract-GCN) = +0.140  [+0.076,+0.226]  p_holm=<0.001
+    ETH2Vec (D2V+SVM) - DeepSolid = -0.137  [-0.231,-0.040]  p_holm=0.045
+    XGBoost (fused) - HybridVulDetect = +0.126  [+0.049,+0.197]  p_holm=0.019
+
+  Paired bootstrap on cgt macro-F1, significant pairs (Holm p < 0.05):
+    ETH2Vec (D2V+SVM) - SmartBERT = -0.197  [-0.248,-0.146]  p_holm=<0.001
+    ETH2Vec (D2V+SVM) - CodeBERT = -0.176  [-0.225,-0.128]  p_holm=<0.001
+    DeepSolid - SmartBERT = -0.174  [-0.212,-0.135]  p_holm=<0.001
+    HybridVulDetect - SmartBERT = -0.162  [-0.200,-0.122]  p_holm=<0.001
+    DeepSolid - CodeBERT = -0.153  [-0.190,-0.114]  p_holm=<0.001
+    HybridVulDetect - CodeBERT = -0.141  [-0.178,-0.101]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - SmartBERT = -0.128  [-0.170,-0.089]  p_holm=<0.001
+    ETH2Vec (D2V+SVM) - GNN (Contract-GCN) = -0.117  [-0.165,-0.068]  p_holm=<0.001
+    XGBoost (fused) - ETH2Vec (D2V+SVM) = +0.116  [+0.066,+0.166]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - CodeBERT = -0.108  [-0.147,-0.071]  p_holm=<0.001
+    DeepSolid - GNN (Contract-GCN) = -0.093  [-0.121,-0.065]  p_holm=<0.001
+    XGBoost (fused) - DeepSolid = +0.092  [+0.060,+0.124]  p_holm=<0.001
+    XGBoost (fused) - SmartBERT = -0.081  [-0.113,-0.051]  p_holm=<0.001
+    HybridVulDetect - GNN (Contract-GCN) = -0.081  [-0.109,-0.053]  p_holm=<0.001
+    SmartBERT - GNN (Contract-GCN) = +0.080  [+0.046,+0.114]  p_holm=<0.001
+    XGBoost (fused) - HybridVulDetect = +0.080  [+0.049,+0.112]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - ETH2Vec (D2V+SVM) = +0.069  [+0.019,+0.118]  p_holm=0.047
+    XGBoost (fused) - CodeBERT = -0.060  [-0.090,-0.029]  p_holm=<0.001
+    CodeBERT - GNN (Contract-GCN) = +0.059  [+0.023,+0.094]  p_holm=0.009
+    DeepSolid - HybridVulDetect = -0.012  [-0.020,-0.005]  p_holm=0.012
+
+  Paired bootstrap on solidifi macro-F1, significant pairs (Holm p < 0.05):
+    ETH2Vec (D2V+SVM) - CodeBERT = -0.160  [-0.248,-0.082]  p_holm=<0.001
+    ETH2Vec (D2V+SVM) - SmartBERT = -0.159  [-0.246,-0.081]  p_holm=<0.001
+    ETH2Vec (D2V+SVM) - GNN (Contract-GCN) = -0.144  [-0.226,-0.072]  p_holm=<0.001
+    XGBoost (fused) - ETH2Vec (D2V+SVM) = +0.133  [+0.059,+0.214]  p_holm=0.005
+    ETH2Vec (D2V+SVM) - HybridVulDetect = -0.111  [-0.190,-0.040]  p_holm=0.010
+    ETH2Vec (D2V+SVM) - DeepSolid = -0.091  [-0.173,-0.019]  p_holm=0.045
+    DeepSolid - CodeBERT = -0.069  [-0.108,-0.040]  p_holm=<0.001
+    DeepSolid - SmartBERT = -0.068  [-0.107,-0.040]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - CodeBERT = -0.067  [-0.118,-0.028]  p_holm=<0.001
+    SmartEmbed (W2V+RF) - SmartBERT = -0.067  [-0.116,-0.028]  p_holm=<0.001
+    DeepSolid - GNN (Contract-GCN) = -0.053  [-0.080,-0.031]  p_holm=<0.001
+    HybridVulDetect - CodeBERT = -0.049  [-0.084,-0.024]  p_holm=<0.001
+    HybridVulDetect - SmartBERT = -0.049  [-0.082,-0.024]  p_holm=<0.001
+    XGBoost (fused) - DeepSolid = +0.042  [+0.024,+0.063]  p_holm=<0.001
+    HybridVulDetect - GNN (Contract-GCN) = -0.033  [-0.057,-0.015]  p_holm=<0.001
+    XGBoost (fused) - CodeBERT = -0.027  [-0.049,-0.011]  p_holm=<0.001
+    XGBoost (fused) - SmartBERT = -0.027  [-0.048,-0.011]  p_holm=<0.001
+    XGBoost (fused) - HybridVulDetect = +0.022  [+0.007,+0.039]  p_holm=0.025
+    DeepSolid - HybridVulDetect = -0.020  [-0.028,-0.012]  p_holm=<0.001
+    CodeBERT - GNN (Contract-GCN) = +0.016  [+0.001,+0.042]  p_holm=0.013
+    SmartBERT - GNN (Contract-GCN) = +0.016  [+0.001,+0.041]  p_holm=0.013
+
+====================================================================================================
+  PER-CLASS F1 (all contracts; out-of-fold pooled per repeat, mean over repeats)
+====================================================================================================
+  Model                   access_contr    arithmetic  front_runnin    reentrancy  time_manipul  unchecked_lo
+  XGBoost (fused)                0.749         0.760         0.664         0.669         0.768         0.695
+  SmartEmbed (W2V+RF)            0.730         0.705         0.644         0.611         0.689         0.652
+  ETH2Vec (D2V+SVM)              0.517         0.585         0.541         0.519         0.711         0.618
+  DeepSolid                      0.650         0.718         0.585         0.630         0.700         0.544
+  HybridVulDetect                0.659         0.731         0.598         0.638         0.713         0.572
+  CodeBERT                       0.821         0.788         0.652         0.753         0.780         0.761
+  SmartBERT                      0.842         0.788         0.653         0.768         0.780         0.767
+  GNN (Contract-GCN)             0.735         0.761         0.644         0.678         0.727         0.677
+
+====================================================================================================
+  MATCHED SUBSET: only the 928 contracts that compile to EVM bytecode (SolidiFI 302, real-world 626)
+====================================================================================================
+  Model                           fold macro-F1 [corr. CI]     real-world pooled [boot CI]      ETH2Vec - model (Holm p)
+  XGBoost (fused)       0.711 [0.641,0.781]             0.574 [0.525,0.615]                -0.090 (0.017)
+  SmartEmbed (W2V+RF)   0.657 [0.577,0.737]             0.501 [0.447,0.548]                -0.036 (0.815)
+  ETH2Vec (D2V+SVM)     0.621 [0.548,0.694]             0.460 [0.413,0.500]                            --
+  DeepSolid             0.624 [0.539,0.710]             0.459 [0.416,0.497]                -0.003 (1.000)
+  HybridVulDetect       0.638 [0.559,0.718]             0.466 [0.422,0.504]                -0.017 (1.000)
+  CodeBERT              0.753 [0.695,0.810]             0.629 [0.582,0.671]               -0.132 (<0.001)
+  SmartBERT             0.762 [0.709,0.816]             0.649 [0.602,0.691]               -0.141 (<0.001)
+  GNN (Contract-GCN)    0.701 [0.634,0.768]             0.556 [0.512,0.593]                -0.080 (0.017)
+
+====================================================================================================
+  MODEL-SEED STUDY (fold split fixed at seed 42, only the training seed varies)
+====================================================================================================
+  DeepSolid              seeds [42, 43, 44, 45, 46]  CV macro-F1 SD 0.0204 range [0.587,0.635]   real-world SD 0.0094 range [0.452,0.474]
+  HybridVulDetect        seeds [42, 43, 44, 45, 46]  CV macro-F1 SD 0.0165 range [0.607,0.649]   real-world SD 0.0159 range [0.457,0.495]
+  CodeBERT               seeds [42, 43, 44, 45, 46]  CV macro-F1 SD 0.0063 range [0.736,0.752]   real-world SD 0.0097 range [0.606,0.632]
+  SmartBERT              seeds [42, 43, 44, 45, 46]  CV macro-F1 SD 0.0108 range [0.740,0.768]   real-world SD 0.0198 range [0.616,0.665]
+  GNN (Contract-GCN)     seeds [42, 43, 44, 45, 46]  CV macro-F1 SD 0.0101 range [0.670,0.697]   real-world SD 0.0159 range [0.538,0.576]
+
+====================================================================================================
+  LEAVE-ONE-SOURCE-OUT macro-F1: mean over seeds +/- SD [min,max] {bootstrap 95% CI}
+====================================================================================================
+  realworld_to_solidifi
+    XGBoost (fused)        n_seeds=5  solidifi: 0.297+/-0.025 [0.261,0.323] {0.268,0.323}
+    SmartEmbed (W2V+RF)    n_seeds=5  solidifi: 0.317+/-0.033 [0.274,0.351] {0.282,0.347}
+    ETH2Vec (D2V+SVM)      n_seeds=5  solidifi: 0.177+/-0.023 [0.155,0.214] {0.139,0.213}
+    DeepSolid              n_seeds=5  solidifi: 0.367+/-0.025 [0.335,0.396] {0.329,0.403}
+    HybridVulDetect        n_seeds=5  solidifi: 0.377+/-0.029 [0.330,0.408] {0.336,0.412}
+    CodeBERT               n_seeds=5  solidifi: 0.391+/-0.051 [0.326,0.466] {0.369,0.411}
+    SmartBERT              n_seeds=5  solidifi: 0.427+/-0.038 [0.386,0.475] {0.396,0.456}
+    GNN (Contract-GCN)     n_seeds=5  solidifi: 0.442+/-0.088 [0.349,0.589] {0.400,0.478}
+  solidifi_to_realworld
+    XGBoost (fused)        n_seeds=5  realworld: 0.209+/-0.005 [0.202,0.215] {0.179,0.239}   smartbugs: 0.376+/-0.020 [0.348,0.399] {0.260,0.441}   cgt: 0.186+/-0.003 [0.183,0.190] {0.156,0.216}
+    SmartEmbed (W2V+RF)    n_seeds=5  realworld: 0.179+/-0.015 [0.156,0.194] {0.152,0.205}   smartbugs: 0.221+/-0.032 [0.166,0.243] {0.148,0.283}   cgt: 0.162+/-0.012 [0.145,0.174] {0.137,0.187}
+    ETH2Vec (D2V+SVM)      n_seeds=5  realworld: 0.131+/-0.020 [0.111,0.156] {0.107,0.155}   smartbugs: 0.146+/-0.032 [0.109,0.187] {0.105,0.180}   cgt: 0.111+/-0.014 [0.099,0.128] {0.090,0.133}
+    DeepSolid              n_seeds=5  realworld: 0.258+/-0.004 [0.252,0.263] {0.222,0.294}   smartbugs: 0.306+/-0.016 [0.292,0.334] {0.209,0.429}   cgt: 0.238+/-0.004 [0.235,0.245] {0.203,0.274}
+    HybridVulDetect        n_seeds=5  realworld: 0.262+/-0.008 [0.251,0.271] {0.225,0.299}   smartbugs: 0.325+/-0.028 [0.281,0.352] {0.230,0.448}   cgt: 0.240+/-0.008 [0.232,0.248] {0.203,0.277}
+    CodeBERT               n_seeds=5  realworld: 0.213+/-0.033 [0.185,0.270] {0.187,0.238}   smartbugs: 0.364+/-0.072 [0.277,0.433] {0.277,0.439}   cgt: 0.180+/-0.035 [0.138,0.234] {0.156,0.204}
+    SmartBERT              n_seeds=5  realworld: 0.219+/-0.030 [0.176,0.251] {0.187,0.249}   smartbugs: 0.485+/-0.017 [0.459,0.501] {0.348,0.587}   cgt: 0.175+/-0.029 [0.136,0.205] {0.143,0.205}
+    GNN (Contract-GCN)     n_seeds=5  realworld: 0.151+/-0.025 [0.121,0.185] {0.126,0.175}   smartbugs: 0.252+/-0.058 [0.186,0.316] {0.172,0.327}   cgt: 0.130+/-0.020 [0.109,0.159] {0.105,0.154}

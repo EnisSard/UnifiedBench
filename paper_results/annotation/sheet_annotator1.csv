@@ -1,0 +1,73 @@
+id,label,confidence,second,notes
+A001,time_manipulation,1,,crowdsale deadline now <= endDate (standard)
+A002,time_manipulation,1,,crowdsale startTime/endTime use now (standard)
+A003,access_control,2,unchecked_low_level_calls,_delegate() proxy delegatecall & call
+A004,unchecked_low_level_calls,3,front_running,andTheWinnerIs/getProfit send()
+A005,access_control,3,,kill() suicide(owner) / missing auth
+A006,reentrancy,3,time_manipulation,Collect() sends ETH via call.value before balance=0
+A007,time_manipulation,1,,ICO bonus tiers check now against fixed timestamps
+A008,access_control,3,,sendTo tx.origin
+A009,access_control,3,,suicideSelf selfdestruct
+A010,unchecked_low_level_calls,1,none_of_these,burn()/release() return send() bool without checking/reverting internally (borderline)
+A011,none_of_these,2,,only 1 now check: withdrawDate lock
+A012,none_of_these,2,,"Ethash verification math only, no ETH/auth risk"
+A013,unchecked_low_level_calls,3,,transfer caddress.call
+A014,reentrancy,2,,state updated after call
+A015,access_control,2,unchecked_low_level_calls,delegatedFwd delegatecall
+A016,none_of_these,2,,customerDepositedEther() checks all 3 send() calls with if (!...) throw;
+A017,arithmetic,3,,run count -= input
+A018,access_control,2,,tx.origin auth
+A019,unchecked_low_level_calls,2,,low-level call() present without clear check
+A020,none_of_these,2,,"ERC20 token, no external call/ts/auth flaw"
+A021,time_manipulation,2,,bonusTime check uses now <= bonusTime
+A022,access_control,2,,tx.origin auth
+A023,access_control,3,,recovery() hashes _password on-chain & MyTestWallet7() typo
+A024,access_control,2,,forward delegatecall
+A025,unchecked_low_level_calls,2,,sendMoney call.value
+A026,none_of_these,2,,ERC20 token using SafeMath
+A027,reentrancy,2,,state updated after call
+A028,unchecked_low_level_calls,2,,execute/send call.value
+A029,front_running,2,,collect() & returnToSender() check call.value() return; sendTo()/collect() expose remittance hash/codes
+A030,access_control,3,unchecked_low_level_calls,withdraw() delegatecall to attacker-controlled lib
+A031,none_of_these,2,,"AttestationManager registry, no ETH/call flaw"
+A032,access_control,3,reentrancy,initWallet / withdraw
+A033,arithmetic,3,,run count -= input
+A034,front_running,3,,claimReward TOD
+A035,none_of_these,2,,"NoxonInit() has onlyOwner; SafeMath used; initialized = block.timestamp is a flag, not exploitable"
+A036,arithmetic,2,,MyToken transfer/transferFrom without SafeMath
+A037,reentrancy,2,,state updated after call
+A038,time_manipulation,3,,play() uses sha3(block.timestamp) % 2 for RNG
+A039,access_control,2,arithmetic,kill() callable by anyone when totalTokens==0
+A040,access_control,3,,withdrawAllAnyone
+A041,access_control,2,,BdpEntryPoint proxy delegatecall
+A042,access_control,2,,drain() checks send() with if (!...) throw; confirm() / request() silent return on auth/fee failure
+A043,unchecked_low_level_calls,3,,withdrawBalance send
+A044,access_control,2,arithmetic,closeSession() unprotected suicide(registrationContract)
+A045,reentrancy,3,,withdraw call.value
+A046,arithmetic,2,,transfer balanceOf
+A047,front_running,2,,solve sha3 race
+A048,time_manipulation,3,,isSaleFinished block.timestamp
+A049,time_manipulation,2,,resqueRequestTime + 1 days uses now
+A050,unchecked_low_level_calls,2,,checkDepth call.gas
+A051,unchecked_low_level_calls,3,,transfer caddress.call
+A052,front_running,2,,buyTile() checks owner.send(price) with if/else throw; tile price/ownership race on buyTile()/setTile()
+A053,unchecked_low_level_calls,2,,Oraclize query uses low-level call()
+A054,front_running,2,time_manipulation,DEX order matching/expiry uses timestamp
+A055,access_control,3,,initCapsule() unprotected Owner hijack enables kill()
+A056,access_control,2,,drain() checks send() with if (!...) throw; only_owner/only_delegate silently return instead of revert
+A057,time_manipulation,2,,crowdsale bonus tiers use START + 1 days/weeks
+A058,time_manipulation,1,,dividend timer uses now >= lastupdate_
+A059,time_manipulation,2,,startTime/deadline checks use block.timestamp
+A060,time_manipulation,2,,throne timers lastFell/onThrone use block.timestamp
+A061,time_manipulation,3,,fallback now % 15
+A062,unchecked_low_level_calls,2,,transferIfHF send
+A063,unchecked_low_level_calls,2,,pay deployer.send
+A064,arithmetic,2,,MetaGold transfer without SafeMath
+A065,unchecked_low_level_calls,2,,split send
+A066,time_manipulation,2,,LCopenTimeout/updateLCtimeout use now
+A067,arithmetic,2,,ELYTE _transfer without SafeMath
+A068,reentrancy,2,,state updated after call
+A069,arithmetic,3,,buy numTokens * PRICE
+A070,arithmetic,2,,POWHClone balance/dividend math without SafeMath
+A071,time_manipulation,3,,payOut/randomGen block.timestamp
+A072,access_control,3,,Xply tx.origin/selfdestruct

@@ -1,0 +1,71 @@
+DAppSCAN external test: 392 contracts, 255 groups; classes access_control 65, arithmetic 102, front_running 55, reentrancy 86, time_manipulation 27, unchecked_low_level_calls 57
+Subsets: no near-copy = without files sharing >= 50% of their 5-grams with one benchmark contract; no SWC-108-only = without access-control labels resting on SWC-108 alone; both exclusions = both
+Sizes: all n=392, no near-copy n=379, no SWC-108-only n=367, declared >=0.5 n=333, both exclusions n=354
+References: always 'arithmetic' macro-F1 0.069 (accuracy 0.260); guessing in proportion to the labels: expected macro-F1 0.167 (accuracy 0.189)
+
+1. MACRO-F1 ON DAppSCAN by training set (pooled over seeds; 95% group bootstrap; accuracy in brackets)
+  model                                    benchmark                    real-world                      SolidiFI                   DAppSCAN CV
+  SmartBERT                 0.179 [0.14,0.21] (0.19)      0.181 [0.14,0.22] (0.20)      0.108 [0.08,0.13] (0.16)      0.294 [0.25,0.33] (0.32)
+  CodeBERT                  0.168 [0.14,0.20] (0.18)      0.176 [0.14,0.21] (0.20)      0.152 [0.13,0.18] (0.18)      0.251 [0.21,0.28] (0.28)
+  XGBoost                   0.213 [0.18,0.25] (0.23)      0.215 [0.18,0.25] (0.23)      0.182 [0.15,0.22] (0.22)      0.308 [0.26,0.35] (0.35)
+  GNN                       0.219 [0.18,0.26] (0.24)      0.207 [0.17,0.24] (0.23)      0.134 [0.11,0.16] (0.16)      0.287 [0.25,0.32] (0.31)
+  SmartEmbed                0.180 [0.15,0.21] (0.21)      0.174 [0.14,0.21] (0.20)      0.154 [0.13,0.18] (0.20)      0.232 [0.19,0.27] (0.30)
+  HybridVulDetect           0.172 [0.14,0.20] (0.20)      0.153 [0.13,0.18] (0.19)      0.225 [0.19,0.26] (0.26)      0.245 [0.22,0.27] (0.29)
+  DeepSolid                 0.164 [0.13,0.20] (0.20)      0.158 [0.13,0.19] (0.19)      0.213 [0.17,0.25] (0.24)      0.249 [0.22,0.28] (0.30)
+  ETH2Vec                   0.081 [0.07,0.10] (0.25)      0.080 [0.06,0.10] (0.25)      0.056 [0.04,0.08] (0.15)      0.096 [0.08,0.12] (0.23)
+  TF-IDF+LR (ctrl)          0.198 [0.16,0.24] (0.22)      0.182 [0.14,0.22] (0.21)      0.079 [0.05,0.11] (0.15)      0.320 [0.27,0.37] (0.35)
+  static XGB (ctrl)         0.158 [0.12,0.19] (0.16)      0.144 [0.11,0.18] (0.15)      0.116 [0.08,0.15] (0.16)      0.219 [0.18,0.25] (0.25)
+  seeds: benchmark [3]; real-world [3]; SolidiFI [3]; DAppSCAN CV [3]
+
+2. BENCHMARK-TRAINED MODELS ON STRICTER SUBSETS (macro-F1, pooled over seeds)
+  model                            all (392)    no near-copy (379) no SWC-108-only (367)  declared >=0.5 (333) both exclusions (354)
+  SmartBERT                            0.179                 0.173                 0.174                 0.176                 0.169
+  CodeBERT                             0.168                 0.168                 0.169                 0.164                 0.170
+  XGBoost                              0.213                 0.216                 0.206                 0.215                 0.209
+  GNN                                  0.219                 0.219                 0.213                 0.213                 0.213
+  SmartEmbed                           0.180                 0.184                 0.175                 0.187                 0.180
+  HybridVulDetect                      0.172                 0.176                 0.162                 0.165                 0.165
+  DeepSolid                            0.164                 0.166                 0.152                 0.155                 0.154
+  ETH2Vec                              0.081                 0.081                 0.084                 0.074                 0.084
+  TF-IDF+LR (ctrl)                     0.198                 0.205                 0.212                 0.198                 0.219
+  static XGB (ctrl)                    0.158                 0.161                 0.171                 0.158                 0.174
+
+3. BENCHMARK-TRAINED MODELS: per-class recall on DAppSCAN (pooled over seeds) and predicted-class shares
+  model                 access_contr    arithmetic  front_runnin    reentrancy  time_manipul  unchecked_lo   most predicted
+  SmartBERT                     0.33          0.10          0.04          0.17          0.40          0.28   unchecked_low_level_calls 31%
+  CodeBERT                      0.26          0.08          0.02          0.24          0.27          0.31   unchecked_low_level_calls 42%
+  XGBoost                       0.41          0.20          0.03          0.15          0.56          0.24   time_manipulation 26%
+  GNN                           0.42          0.25          0.06          0.25          0.28          0.18   access_control 29%
+  SmartEmbed                    0.22          0.32          0.02          0.05          0.27          0.40   unchecked_low_level_calls 39%
+  HybridVulDetect               0.53          0.14          0.17          0.12          0.41          0.00   access_control 39%
+  DeepSolid                     0.55          0.16          0.08          0.09          0.47          0.01   access_control 41%
+  ETH2Vec                       0.04          0.94          0.00          0.00          0.00          0.00   arithmetic 93%
+  TF-IDF+LR (ctrl)              0.23          0.30          0.02          0.07          0.52          0.37   unchecked_low_level_calls 37%
+  static XGB (ctrl)             0.17          0.13          0.10          0.05          0.37          0.29   unchecked_low_level_calls 43%
+
+4. PAIRED DIFFERENCES on DAppSCAN (macro-F1, same resampled groups; 95% interval)
+  benchmark    SmartBERT - TF-IDF+LR (ctrl)           -0.019 [-0.065, +0.024]  p=0.397
+  benchmark    CodeBERT - TF-IDF+LR (ctrl)            -0.030 [-0.071, +0.010]  p=0.151
+  benchmark    SmartBERT - CodeBERT                   +0.011 [-0.016, +0.039]  p=0.452
+  real-world   SmartBERT - TF-IDF+LR (ctrl)           -0.000 [-0.040, +0.036]  p=0.961
+  real-world   CodeBERT - TF-IDF+LR (ctrl)            -0.006 [-0.044, +0.034]  p=0.761
+  real-world   SmartBERT - CodeBERT                   +0.006 [-0.027, +0.035]  p=0.753
+  DAppSCAN CV  SmartBERT - TF-IDF+LR (ctrl)           -0.026 [-0.068, +0.015]  p=0.198
+  DAppSCAN CV  CodeBERT - TF-IDF+LR (ctrl)            -0.069 [-0.112, -0.023]  p<0.001
+  DAppSCAN CV  SmartBERT - CodeBERT                   +0.043 [+0.002, +0.080]  p=0.039
+
+5. CHANCE LEVEL PER MODEL: mean macro-F1 over 2000 label shufflings (same shuffle for every seed);
+   'above' = the lower end of the 95% group-bootstrap interval of section 1 exceeds it
+  model                              benchmark              real-world                SolidiFI             DAppSCAN CV
+  SmartBERT               0.179 vs 0.137 above    0.181 vs 0.136 above    0.108 vs 0.072 above    0.294 vs 0.165 above
+  CodeBERT                0.168 vs 0.132 above    0.176 vs 0.136 above    0.152 vs 0.111 above    0.251 vs 0.163 above
+  XGBoost                 0.213 vs 0.143 above    0.215 vs 0.139 above    0.182 vs 0.137 above    0.308 vs 0.164 above
+  GNN                     0.219 vs 0.152 above    0.207 vs 0.152 above    0.134 vs 0.106   -      0.287 vs 0.165 above
+  SmartEmbed              0.180 vs 0.139 above    0.174 vs 0.135 above    0.154 vs 0.129   -      0.232 vs 0.159 above
+  HybridVulDetect         0.172 vs 0.121 above    0.153 vs 0.116 above    0.225 vs 0.139 above    0.245 vs 0.150 above
+  DeepSolid               0.164 vs 0.115 above    0.158 vs 0.109 above    0.213 vs 0.138 above    0.249 vs 0.149 above
+  ETH2Vec                 0.081 vs 0.089   -      0.080 vs 0.088   -      0.056 vs 0.048   -      0.096 vs 0.102   -  
+  TF-IDF+LR (ctrl)        0.198 vs 0.127 above    0.182 vs 0.130 above    0.079 vs 0.051   -      0.320 vs 0.166 above
+  static XGB (ctrl)       0.158 vs 0.139   -      0.144 vs 0.136   -      0.116 vs 0.088   -      0.219 vs 0.166 above
+
+ETH2Vec: 38 of 392 DAppSCAN files compile on their own (354 get the majority training class); benchmark-trained macro-F1 on the compiled ones 0.129 (accuracy 0.184); their classes: access_control 6, arithmetic 10, front_running 8, reentrancy 7, time_manipulation 4, unchecked_low_level_calls 3
