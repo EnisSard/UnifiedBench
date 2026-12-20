@@ -57,9 +57,11 @@ Composition (1,080 contracts):
   label set; sources that differ only in the compiler-version pragma count as one contract, and their labels are
   merged. Of the 1,114 candidate sources, the 465 that carry more than one class are excluded
   (`--cgt-multilabel drop`, the default; `--cgt-multilabel keep` writes them to a separate multi-label variant,
-  used for training only by profile `multilabel`), and 42 exact duplicates of already-kept files are removed, leaving
-  607 single-label CGT contracts. 488 of them declare a compiler-version pragma, but 465 use constructs removed in
-  Solidity 0.5, so the CGT part is almost entirely legacy code and a time-disjoint split is not possible. Each CGT
+  used by profile `multilabel`, where clone families are formed over all contracts together and the multi-label
+  contracts are never scored), and 42 exact duplicates of already-kept files are removed, leaving
+  607 single-label CGT contracts. 488 of them declare a compiler-version pragma, but 466 use constructs removed in
+  Solidity 0.5, so the CGT part is almost entirely legacy code; a reliable time-disjoint evaluation could not be
+  established from the available temporal metadata (a declared compiler version is not a creation or deployment date). Each CGT
   contract carries the label of the tool-evaluation campaign that assessed it (Zeus 225, ContractFuzzer 161,
   EthRacer 57, Doublade 56, eThor 27, CodeSmells 22, EverEvolvingG 21, others 38). Classes and campaigns are tied
   (92% of the CGT Arithmetic contracts come from Zeus, 97% of Time Manipulation from ContractFuzzer, 64% of
@@ -93,8 +95,8 @@ consolidated table (`paper_results/main/analysis/label_crosscheck.txt`).
 All models use the same folds, the same sample weights and the same run seed in every repeat. Every training
 contract is weighted by the balanced weight of its class times a source factor that gives the SolidiFI and the
 real-world part of the training split equal total weight. In the main run (profile `main`) every model uses a
-single configuration of common settings for its model family, so comparisons hold under this fixed budget rather
-than at each model's own optimum; the variant `tune` adds a nested hyperparameter search
+predefined, model-specific training configuration kept fixed across folds and repetitions for reproducibility, so
+comparisons hold under these fixed configurations, not under an equal compute budget or at each model's own optimum; the variant `tune` adds a nested hyperparameter search
 (`train/tuning.py`) and changes nothing else.
 
 | Key               | Model                | Representation                                                                 | Classifier                                   |
@@ -147,7 +149,7 @@ CGT) are read in full by the Transformers.
 |---|---|---|
 | `main` | main results | comment removal, chunked inputs, neutral SolidiFI identifiers, source-balanced weights |
 | `tune` | one-change comparison | `main` + nested hyperparameter search |
-| `multilabel` | one-change comparison | `main` + the 465 multi-label CGT contracts in training only (one row per label, weight 1/number of labels; never scored) |
+| `multilabel` | one-change comparison | `main` + the 465 multi-label CGT contracts (clone families formed over all contracts together; one row per label, weight 1/number of labels; never scored) |
 | `risk` | one-change comparison | `main` + risk-ranked chunk selection for long contracts |
 | `noise10`, `noise20` | training-label noise | `main` with 10% / 20% of the real-world training labels of every fold replaced by a random other class (test labels never change) |
 | `notier3` | contested labels | `main` with the 32 Tier 3 labels removed from training (they stay in the test folds) |
@@ -185,9 +187,11 @@ CGT) are read in full by the Transformers.
   training-seed study measures the latter.
 - **Grouping comparison:** the first repeat retrained with one group per SolidiFI file instead of one per base
   contract.
-- **SmartBERT exposure check** (`smartbert_overlap_check.py`): every benchmark contract is matched, by address and by
+- **SmartBERT corpus-overlap check** (`smartbert_overlap_check.py`): every benchmark contract is matched, by address and by
   token 5-gram containment, against the public corpus that SmartBERT-v3 lists as its pre-training data, and SmartBERT
-  is compared with CodeBERT on the contracts that do not occur in it.
+  is compared with CodeBERT on the contracts with no detected overlap. Detected overlap is not proof of training-set
+  membership, and no detected overlap does not prove a contract was unseen; the report labels the two groups
+  `exposed` and `unexposed`.
 
 ## Results reported in the paper
 
@@ -261,7 +265,7 @@ label-noise comparisons in `paper_results/<variant>/analysis/compare_vs_main.txt
 | `additional_report.txt` | label-confidence tiers, SmartBugs Curated vs. CGT, CGT campaigns, input length, alternative aggregations, grouping comparison |
 | `extra_checks.txt` | CGT per-class intervals, test-to-training-ratio sensitivity, majority-vote ensemble |
 | `contamination_report.txt` | SmartBERT masked-language-model memorisation diagnostic (heuristic, not a membership test) |
-| `smartbert_overlap.txt`, `smartbert_overlap.csv` | SmartBERT exposure check: matches with its listed pre-training corpus, SmartBERT vs. CodeBERT on the unexposed contracts |
+| `smartbert_overlap.txt`, `smartbert_overlap.csv` | SmartBERT corpus-overlap check: matches with its listed pre-training corpus, SmartBERT vs. CodeBERT on the contracts with no detected overlap (labelled `unexposed` in the report) |
 | `fold_conventions.txt` | fold-level real-world tests under three macro-F1 class-set conventions; per-repeat comparisons |
 | `compiler_era.txt` | results by compiler era of the real-world contracts |
 | `label_crosscheck.txt` | labels against the other assessment campaigns in CGT |
@@ -284,7 +288,7 @@ label-noise comparisons in `paper_results/<variant>/analysis/compare_vs_main.txt
 ├── additional_analyses.py           # label tiers, SmartBugs vs. CGT, input length, alternative aggregations
 ├── extra_checks.py                  # CGT per-class CIs, ratio sensitivity of the t-test, majority-vote ensemble
 ├── contamination_check.py           # SmartBERT masked-language-model memorisation diagnostic
-├── smartbert_overlap_check.py       # SmartBERT exposure check against its listed pre-training corpus
+├── smartbert_overlap_check.py       # SmartBERT corpus-overlap check against its listed pre-training corpus
 ├── fold_convention_check.py         # fold-level tests under alternative macro-F1 class-set conventions
 ├── label_crosscheck.py              # labels against the other assessment campaigns in CGT
 ├── generate_permutation_importance.py  # permutation importance for the fused XGBoost model (grouped folds)
@@ -368,7 +372,7 @@ python fold_convention_check.py            # fold_conventions.txt
 python compiler_era_check.py               # compiler_era.txt
 python campaign_holdout_report.py          # campaign_holdout/holdout_report.txt
 python label_crosscheck.py                 # results/label_crosscheck.txt
-#    SmartBERT exposure check: needs web3_all.sql.gz (about 413 MB) from the Hugging Face dataset
+#    SmartBERT corpus-overlap check: needs web3_all.sql.gz (about 413 MB) from the Hugging Face dataset
 #    web3se/smart-contract-intent-vul-dataset, which is not redistributed here
 python smartbert_overlap_check.py --dump <path>/web3_all.sql.gz   # smartbert_overlap.txt / .csv
 

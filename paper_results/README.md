@@ -19,7 +19,7 @@ statistics and the constant-predictor baseline are computed from the built datas
 | `main/analysis/fold_conventions.txt`, `fold_conventions.json` | Fold-level real-world tests under three macro-F1 class-set conventions; per-repeat comparisons (`fold_convention_check.py`) |
 | `main/analysis/compiler_era.txt`, `compiler_era.json` | Results by compiler era of the real-world contracts (`compiler_era_check.py`) |
 | `main/analysis/contamination_report.txt`, `contamination.json` | SmartBERT memorisation diagnostic, heuristic (`contamination_check.py`) |
-| `main/analysis/smartbert_overlap.txt`, `smartbert_overlap.csv`, `smartbert_overlap_meta.json` | SmartBERT exposure check against its listed pre-training corpus (`smartbert_overlap_check.py`) |
+| `main/analysis/smartbert_overlap.txt`, `smartbert_overlap.csv`, `smartbert_overlap_meta.json` | SmartBERT corpus-overlap check against its listed pre-training corpus (`smartbert_overlap_check.py`; the report labels contracts with and without detected overlap `exposed` and `unexposed`) |
 | `main/analysis/permutation_importance/` | Permutation importance of the fused XGBoost model (`generate_permutation_importance.py`) |
 | `main/analysis/label_crosscheck.txt`, `label_crosscheck.json` | Labels against the other assessment campaigns in CGT (`label_crosscheck.py`) |
 | `main/analysis/summary.txt`, `summary.json` | Summary of the main run (`compare_runs.py main`) |
@@ -30,7 +30,7 @@ statistics and the constant-predictor baseline are computed from the built datas
 | `main/dataset_stats.json`, `main/dataset_stats.txt` | Composition of the benchmark and per-fold class counts (`gen_dataset_stats.py`) |
 | `<variant>/repeats/seed_<42..44>/<model>/fold_results.json` | The six variants, three repeats each (`tune` also keeps the inner-search scores in `<model>/inner/`) |
 | `<variant>/analysis/compare_vs_main.txt`, `compare_vs_main.json` | The variant against `main` on the same repeats and contracts (output of `compare_runs.py`) |
-| `multilabel/manifests/` | Manifests of the multi-label build (adds the 465 multi-label CGT contracts, used for training only) |
+| `multilabel/manifests/` | Manifests of the multi-label build (adds the 465 multi-label CGT contracts; clone families formed over all contracts together; never scored) |
 | `annotation/` | Blind re-annotation of 72 real-world contracts: instructions, key, the two annotators' sheets, `agreement.txt` / `agreement.json` (`make_annotation_sample.py score`) |
 
 `*/eth2vec/compilation_stats.json` gives, per run, the number of contracts that compile to bytecode (ETH2Vec).
